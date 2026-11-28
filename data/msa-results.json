@@ -471,6 +471,38 @@
     }
   },
   {
+    "id": "foralumab-dsur-2026-11",
+    "date": "2026-11-27",
+    "dateDisplay": "2026/11",
+    "competitor": "Tiziana Life Sciences",
+    "drug": "Foralumab 鼻噴",
+    "trial": "TILS-025（MSA 開放標籤 Ph2a）＋跨適應症 DSUR 彙總",
+    "sourceType": "新聞稿",
+    "level": "info",
+    "readout": "公司 2026/11/27 公告向 FDA 遞交更新版年度安全性報告（DSUR，涵蓋 2024/09/02～2026/09/30）。其中 <b>MSA 研究 TILS-025：7 名受試者</b>接受鼻噴 foralumab <b>3～8 週</b>，累計暴露 <b>2.50 病人年</b>；公告未列 MSA 個別的不良事件資料，亦無療效數據。<b>跨適應症彙總</b>累計暴露 <b>48.1 病人年</b>，公司稱鼻噴中樞神經研究中<b>迄今無歸因於研究藥物之嚴重不良事件</b>。",
+    "implication": "→ 短期暴露的公司安全性彙總（公司宣稱），MSA 部分人數少、期間短，尚不能就療效或長期安全性下結論。",
+    "links": [
+      {
+        "label": "公司新聞稿 ↗ SEC 6-K Exhibit 99.1（2026/11/27）",
+        "url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026124334/ea031370101ex99-1.htm"
+      }
+    ],
+    "en": {
+      "drug": "Nasal foralumab",
+      "trial": "TILS-025 (open-label Ph2a in MSA) + pooled cross-indication DSUR",
+      "sourceType": "Press release",
+      "readout": "On 2026/11/27 the company announced it had filed an updated Development Safety Update Report with the FDA (covering 2024/09/02 to 2026/09/30). In the <b>MSA study TILS-025, seven patients</b> received nasal foralumab for <b>3–8 weeks</b>, a cumulative exposure of <b>2.50 patient-years</b>; the release gives no MSA-specific adverse-event data and no efficacy data. <b>Pooled across indications</b>, cumulative exposure was <b>48.1 patient-years</b>, and the company states that <b>no serious adverse events have so far been attributed to study drug</b> in its nasal CNS studies.",
+      "implication": "→ A company safety summary on short exposure (company claim). The MSA portion is small and brief, so no conclusion on efficacy or long-term safety is possible.",
+      "links": [
+        {
+          "label": "Company release ↗ SEC 6-K Exhibit 99.1 (2026/11/27)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026124334/ea031370101ex99-1.htm"
+        }
+      ],
+      "dateDisplay": "2026/11"
+    }
+  },
+  {
     "id": "foralumab-pet-2026-07",
     "date": "2026-07-31",
     "dateDisplay": "2026/07",
