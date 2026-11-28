@@ -1,5 +1,31 @@
 [
   {
+    "id": "tak341-peer-reviewed-2026-11",
+    "date": "2026-11-28",
+    "dateDisplay": "2026/11/28",
+    "level": "info",
+    "tag": "同儕審查論文 · 試驗結果確證",
+    "body": "<b>Takeda／AstraZeneca 的 anti-α-synuclein 抗體 TAK-341（MEDI1341）樞紐性 Ph2（NCT05526391）完整結果，以同儕審查論文形式發表於 Movement Disorders</b>：158人隨機分派，主要指標第52週modified UMSARS Part I變化，TAK-341組與安慰劑組無統計顯著差異（+5.1 vs +5.2分，p=0.961）；惟腦脊髓液游離α-synuclein顯著下降（−38.1% vs +0.3%，p=0.001），確認標的結合成立但未轉化為臨床療效。",
+    "note": "→ 本站此前僅能依武田財報揭露與次級媒體報導記錄此失敗、具體數值無法核實；本論文補齊首個可查證之同儕審查原始數據，試驗雷達／在研療法全景／競品試驗結果已同步更新。",
+    "links": [
+      {
+        "label": "論文 ↗ PubMed 43106059（Mov Disord 2026）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43106059/"
+      }
+    ],
+    "en": {
+      "tag": "Peer-reviewed paper · results confirmed",
+      "body": "<b>Full results of Takeda/AstraZeneca's anti-alpha-synuclein antibody TAK-341 (MEDI1341) pivotal Phase 2 (NCT05526391) were published as a peer-reviewed paper in Movement Disorders</b>: 158 randomised participants; the primary endpoint, week-52 change in modified UMSARS Part I, showed no statistically significant difference between TAK-341 and placebo (+5.1 vs +5.2, P=0.961); however CSF free alpha-synuclein fell significantly (−38.1% vs +0.3%, P=0.001), confirming target engagement without translating into clinical benefit.",
+      "note": "→ This site had previously been able to record this failure only via Takeda's earnings disclosure and secondary media coverage, with specific figures unverifiable; this paper supplies the first verifiable peer-reviewed primary data, and the Trial Radar / Therapy Landscape / Competitive Trial Results entries have been updated accordingly.",
+      "links": [
+        {
+          "label": "Paper ↗ PubMed 43106059 (Mov Disord 2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43106059/"
+        }
+      ]
+    }
+  },
+  {
     "id": "ion464-delay-2026-11",
     "date": "2026-11-27",
     "dateDisplay": "2026/11/27",

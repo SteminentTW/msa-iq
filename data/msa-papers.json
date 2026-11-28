@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43106059",
+    "date": "2026-11-28",
+    "dateDisplay": "2026/11/28",
+    "title": "TAK-341 in Multiple System Atrophy: A Randomized, Double-Blind, Placebo-Controlled, Phase 2 Study.",
+    "journal": "Movement Disorders doi:10.1002/mds.70624 · Loonis R、Antonini A、Asgharnejad M 等（Takeda／AstraZeneca）",
+    "tag": "試驗結果 · anti-α-synuclein 抗體 · 樞紐性 Ph2",
+    "highlight": false,
+    "note": "→ TAK-341（MEDI1341）樞紐性Ph2（NCT05526391）完整同儕審查結果：158人隨機分派（TAK-341組65人、安慰劑組63人完成治療），主要指標第52週modified UMSARS Part I自基線變化，TAK-341組 +5.1分（SD 4.42）vs 安慰劑組 +5.2分（SD 5.05），<b>p=0.961，未達統計顯著</b>；次要療效指標與MRI影像亦無顯著組間差異。<b>標的結合確認成立</b>：第52週腦脊髓液游離α-synuclein平均變化 TAK-341組 −38.1% vs 安慰劑組 +0.3%（p=0.001）。安全性：兩組TEAE發生率相近，耐受性良好。⚠️ 此前本站僅能依武田財報揭露與次級媒體報導記錄此失敗，具體數值無法核實；本論文為首次可查證之同儕審查原始數據來源，詳見 試驗雷達／競品試驗結果 已同步更新。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106059/",
+    "urlLabel": "論文 ↗ PubMed 43106059",
+    "en": {
+      "tag": "Trial results · anti-alpha-synuclein antibody · pivotal Ph2",
+      "journal": "Movement Disorders doi:10.1002/mds.70624 · Loonis R, Antonini A, Asgharnejad M et al. (Takeda/AstraZeneca)",
+      "note": "→ Full peer-reviewed results of TAK-341 (MEDI1341)'s pivotal Phase 2 (NCT05526391): 158 randomised participants (65 completed on TAK-341, 63 on placebo); the primary endpoint, change from baseline at week 52 on modified UMSARS Part I, was +5.1 (SD 4.42) on TAK-341 vs +5.2 (SD 5.05) on placebo, <b>P=0.961, not statistically significant</b>; secondary efficacy outcomes and MRI assessments also showed no significant between-group difference. <b>Target engagement was confirmed</b>: mean change in CSF free alpha-synuclein at week 52 was −38.1% on TAK-341 versus +0.3% on placebo (P=0.001). Safety: TEAE rates were comparable between arms and the drug was well tolerated. ⚠️ This site had previously been able to record this failure only via Takeda's earnings disclosure and secondary media coverage, with specific figures unverifiable; this paper is the first verifiable peer-reviewed primary-data source, and the Trial Radar / Competitive Trial Results entries have been updated accordingly.",
+      "urlLabel": "Paper ↗ PubMed 43106059"
+    }
+  },
+  {
     "id": "pubmed:43101100",
     "date": "2026-11-12",
     "dateDisplay": "2026/11/12",
