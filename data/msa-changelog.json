@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-11-29",
+    "dateDisplay": "2026/11/29",
+    "tag": "每日掃描",
+    "level": "info",
+    "body": "上次真正發布為2026-11-28，缺口1天，正常每日掃描，無需補跑。ClinicalTrials.gov廣掃（query.cond=multiple+system+atrophy，RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING，sort=LastUpdatePostDate:desc，pageSize=50）逐筆核對：近7天內更新且相關之命中僅<b>NCT04165486（ION464）</b>，其登錄最後更新日雖推進至2026-11-27，內容與本站2026-11-27已記錄之版本一致（收案中、估計主要完成日2030-09），本次無需再更新；其餘命中均為「atrophy」關鍵字誤命中之無關疾病（SMA脊髓性肌肉萎縮症×多筆、DMD、FSHD、肌強直性營養不良、肌少症等）或純觀察/登錄型研究，<b>本次CT.gov無新增競品試驗</b>。PubMed「multiple system atrophy」[Title]近7天查詢命中3筆（PubMed 43106059、43079741、43072615），均已收錄於既有文獻清單，<b>本次無新增文獻</b>。已知資產新聞掃描（Alterity ATH434、Lundbeck amlenetug、Ono ONO-2808、Teva emrusolmin、Tiziana foralumab、Mayo MSC、Ionis ION464）查得內容（Alterity Ph3設計已獲FDA共識並預計2026年底啟動、Ono ONO-2808 Ph3註冊等）均為本站已收錄之既有事實，另查得Lundbeck MASCOT Ph3「最後一名受試者完成隨機分派」里程碑公告，惟原始發布日期為2026年3月，已超出本次7天時間窗，依準則不列為本次新增；Mayo MSC、Teva、Tiziana均無近7天內新進展，<b>無近7天內新增可查證競品進展</b>。msa-events.json本週尚未到既定查核週期（上次完成於2026-11-24），本次不動。<b>本次全站無新增資料筆目</b>，weekNewCount維持8。",
+    "en": {
+      "tag": "Daily scan",
+      "body": "Last genuine publish was 2026-11-28, a 1-day gap, so this is a normal daily scan with no backfill needed. The ClinicalTrials.gov broad scan (query.cond=multiple+system+atrophy, RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING, sort=LastUpdatePostDate:desc, pageSize=50) was checked line by line: the only relevant hit updated within the past 7 days was <b>NCT04165486 (ION464)</b> — its registration's last-update date advanced to 2026-11-27, but the content matches the version already recorded here as of 2026-11-27 (recruiting, estimated primary completion 2030-09), so no further update was needed; every other hit was either an \"atrophy\"-keyword false positive for an unrelated disease (spinal muscular atrophy ×several, DMD, FSHD, myotonic dystrophy, sarcopenia, etc.) or a purely observational/registry study, so <b>no new competitor trial was added this round</b>. PubMed's \"multiple system atrophy\"[Title] 7-day query returned 3 hits (PubMed 43106059, 43079741, 43072615), all already on file — <b>no new paper added this round</b>. A news scan of tracked assets (Alterity ATH434, Lundbeck amlenetug, Ono ONO-2808, Teva emrusolmin, Tiziana foralumab, Mayo MSC, Ionis ION464) surfaced only facts already on record here (Alterity's FDA-aligned Phase 3 design with a planned end-2026 start, Ono's ONO-2808 Phase 3 registration, etc.); a Lundbeck MASCOT Phase 3 \"last patient randomized\" milestone announcement was also found, but its original release date was March 2026, outside this round's 7-day window, so it was not recorded as new per the recency rule. Mayo MSC, Teva and Tiziana had no developments within the past 7 days — <b>no new verifiable competitor progress within the window</b>. The msa-events.json weekly conference review (last completed 2026-11-24) is not yet due again, so it was skipped this round. <b>No new entries were added to the site today</b>; weekNewCount remains at 8."
+    }
+  },
+  {
     "date": "2026-11-28",
     "dateDisplay": "2026/11/28",
     "tag": "每日掃描 · 同儕審查論文確證試驗結果",
