@@ -479,7 +479,7 @@
     "trial": "TILS-025（MSA 開放標籤 Ph2a）＋跨適應症 DSUR 彙總",
     "sourceType": "新聞稿",
     "level": "info",
-    "readout": "公司 2026/11/27 公告向 FDA 遞交更新版年度安全性報告（DSUR，涵蓋 2024/09/02～2026/09/30）。其中 <b>MSA 研究 TILS-025：7 名受試者</b>接受鼻噴 foralumab <b>3～8 週</b>，累計暴露 <b>2.50 病人年</b>；公告未列 MSA 個別的不良事件資料，亦無療效數據。<b>跨適應症彙總</b>累計暴露 <b>48.1 病人年</b>，公司稱鼻噴中樞神經研究中<b>迄今無歸因於研究藥物之嚴重不良事件</b>。",
+    "readout": "公司 2026/11/27 公告向 FDA 遞交更新版年度安全性報告（DSUR，涵蓋 2024/09/02～2026/09/30）。其中 <b>MSA 研究 TILS-025：7 名受試者</b>接受鼻噴 foralumab <b>3～8 週</b>，累計暴露 <b>2.50 病人年</b>；公告未列 MSA 個別的不良事件資料，亦無療效數據。<b>跨適應症彙總</b>累計暴露 <b>48.1 病人年</b>，公司稱鼻噴中樞神經研究中<b>迄今無歸因於研究藥物之嚴重不良事件</b>。⚠️ 公告所列人數、週數與累計病人年無法互相吻合（7 人各最多 8 週約僅 1.1 病人年），公告未解釋。",
     "implication": "→ 短期暴露的公司安全性彙總（公司宣稱），MSA 部分人數少、期間短，尚不能就療效或長期安全性下結論。",
     "links": [
       {
@@ -491,7 +491,7 @@
       "drug": "Nasal foralumab",
       "trial": "TILS-025 (open-label Ph2a in MSA) + pooled cross-indication DSUR",
       "sourceType": "Press release",
-      "readout": "On 2026/11/27 the company announced it had filed an updated Development Safety Update Report with the FDA (covering 2024/09/02 to 2026/09/30). In the <b>MSA study TILS-025, seven patients</b> received nasal foralumab for <b>3–8 weeks</b>, a cumulative exposure of <b>2.50 patient-years</b>; the release gives no MSA-specific adverse-event data and no efficacy data. <b>Pooled across indications</b>, cumulative exposure was <b>48.1 patient-years</b>, and the company states that <b>no serious adverse events have so far been attributed to study drug</b> in its nasal CNS studies.",
+      "readout": "On 2026/11/27 the company announced it had filed an updated Development Safety Update Report with the FDA (covering 2024/09/02 to 2026/09/30). In the <b>MSA study TILS-025, seven patients</b> received nasal foralumab for <b>3–8 weeks</b>, a cumulative exposure of <b>2.50 patient-years</b>; the release gives no MSA-specific adverse-event data and no efficacy data. <b>Pooled across indications</b>, cumulative exposure was <b>48.1 patient-years</b>, and the company states that <b>no serious adverse events have so far been attributed to study drug</b> in its nasal CNS studies. ⚠️ The stated patient count, duration range and patient-years do not reconcile (7 patients at no more than 8 weeks each is only about 1.1 patient-years); the release does not explain this.",
       "implication": "→ A company safety summary on short exposure (company claim). The MSA portion is small and brief, so no conclusion on efficacy or long-term safety is possible.",
       "links": [
         {
@@ -621,6 +621,86 @@
         {
           "label": "Follow-on Ph3 trial ↗ NCT07446894",
           "url": "https://clinicaltrials.gov/study/NCT07446894"
+        }
+      ]
+    }
+  },
+  {
+    "id": "foralumab-clinical-2026-11",
+    "date": "2026-11-30",
+    "dateDisplay": "2026/11",
+    "competitor": "Tiziana Life Sciences",
+    "drug": "Foralumab 鼻噴",
+    "trial": "Ph2a（NCT06868628）· 開放標籤，3 名可評估受試者",
+    "sourceType": "新聞稿",
+    "level": "info",
+    "readout": "公司 2026/11/30 公布開放標籤研究（美國 Brigham and Women's Hospital）3 名「可評估」受試者的早期資料，劑量 50 μg 鼻噴。<b>公司稱</b>治療第 3～6 個月的 UMSARS 總分年化惡化速度低於治療最初 3 個月：三人分別由 44.52 降至 5.03、31.31 降至 19.88、37.17 降至 16.75 分／年（<b>三人仍持續惡化</b>；未列 p 值或信賴區間）。TSPO PET 訊號下降：基底核 15.9%～22.1%、小腦 13.6%～26.0%（未列統計檢定）。公司稱耐受良好、無與研究藥物相關之嚴重不良事件。⚠️ n=3、無對照組；比較基準是同一批病人的早期期間，新聞稿他處又稱「治療前觀察期」，說法不一致；公告未定義「可評估」，亦未列總收案數（CT.gov 登錄預計 5 人）。主持人稱結果屬初步、需更大族群確認。",
+    "implication": "→ 該案首次附上臨床量表數字，但樣本極小、無同期對照，無法與自然病程或安慰劑效應區分，不能作為療效證據。",
+    "links": [
+      {
+        "label": "Tiziana 新聞稿 2026/11/30（GlobeNewswire）",
+        "url": "https://globenewswire.com/news-release/2026/11/30/3411807/0/en/tiziana-life-sciences-announces-positive-results-from-phase-2-study-of-nasal-foralumab-in-multiple-system-atrophy-msa.html"
+      },
+      {
+        "label": "新聞稿轉載 ↗ Manila Times",
+        "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/tiziana-life-sciences-announces-positive-results-from-phase-2-study-of-nasal-foralumab-in-multiple-system-atrophy-msa/2480024"
+      }
+    ],
+    "en": {
+      "dateDisplay": "2026/11",
+      "drug": "Nasal foralumab",
+      "trial": "Ph2a (NCT06868628) · open-label, 3 evaluable participants",
+      "sourceType": "Press release",
+      "readout": "On 2026/11/30 the company reported early data from 3 'evaluable' participants in its open-label study at Brigham and Women's Hospital (50 μg intranasal). <b>The company states</b> that annualised progression on total UMSARS was slower in treatment months 3–6 than in the first 3 months of treatment: from 44.52 to 5.03, 31.31 to 19.88 and 37.17 to 16.75 points per year (<b>all three were still progressing</b>; no p-values or confidence intervals). TSPO PET signal fell by 15.9%–22.1% in the basal ganglia and 13.6%–26.0% in the cerebellum (no statistical testing reported). The company reports good tolerability with no study-drug-related serious adverse events. ⚠️ n=3 with no control group; the comparator is the same patients' earlier period, which the release elsewhere calls a 'pre-treatment observation period', an inconsistency; 'evaluable' is not defined and total enrolment is not given (CT.gov lists an estimated 5). The principal investigator calls the findings preliminary and in need of confirmation in a larger population.",
+      "implication": "→ The first clinical-scale figures for this programme, but with a very small sample and no concurrent control they cannot be separated from natural variation or placebo effect and are not evidence of efficacy.",
+      "links": [
+        {
+          "label": "Tiziana release 2026/11/30 (GlobeNewswire)",
+          "url": "https://globenewswire.com/news-release/2026/11/30/3411807/0/en/tiziana-life-sciences-announces-positive-results-from-phase-2-study-of-nasal-foralumab-in-multiple-system-atrophy-msa.html"
+        },
+        {
+          "label": "Syndicated copy ↗ Manila Times",
+          "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/tiziana-life-sciences-announces-positive-results-from-phase-2-study-of-nasal-foralumab-in-multiple-system-atrophy-msa/2480024"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cytora-homsc300-interim-2025",
+    "date": "2025-05-19",
+    "dateDisplay": "2025/05（本站 2026/12 新收錄）",
+    "competitor": "Cytora Ltd.",
+    "drug": "hOMSC300（異體口腔黏膜幹細胞）",
+    "trial": "NCT05698017 · Ph1 開放標籤，以色列單一站點",
+    "sourceType": "新聞稿",
+    "level": "info",
+    "readout": "公司 2025/05/19 公布<b>期中</b>資料（國際 MSA 大會發表），鞘內單次給藥。高劑量 8 人中，中度期（基線 UMSARS ≤20）4 人的 UMSARS 平均變化於第 3／6／9 個月為 1.5／1.8／2 分；公司稱中度組惡化幅度小於晚期組（2 vs 14.5 分，p=0.0345，公告未載明時間點）。MRI 灰白質體積無顯著變化。安全性：給藥後 3～18 個月無與 hOMSC300 相關之嚴重不良事件。⚠️ 樣本極小、無對照組；中度與晚期病人比較<b>不是</b>與對照組比較；對照用的日本登錄研究年份在內文與註腳不一致。CT.gov 已於 2026/12/01 更新為完成（實收 10 人），尚未張貼結果。",
+    "implication": "→ 屬安全性導向的早期資料，療效訊號為公司宣稱且缺乏同期對照。",
+    "links": [
+      {
+        "label": "Cytora 新聞稿 2025/05/19（PR Newswire）",
+        "url": "https://www.prnewswire.com/il/news-releases/cytora-reports-phase-1-data-of-stem-cell-treatment-for-multiple-system-atrophy-302458811.html"
+      },
+      {
+        "label": "試驗登錄 ↗ NCT05698017",
+        "url": "https://clinicaltrials.gov/study/NCT05698017"
+      }
+    ],
+    "en": {
+      "dateDisplay": "2025/05 (newly added to this site 2026/12)",
+      "drug": "hOMSC300 (allogeneic oral mucosa stem cells)",
+      "trial": "NCT05698017 · open-label Ph1, single site in Israel",
+      "sourceType": "Press release",
+      "readout": "On 2025/05/19 the company reported <b>interim</b> data (presented at the International MSA Congress) after a single intrathecal dose. Of 8 high-dose patients, the 4 at moderate stage (baseline UMSARS ≤20) had mean UMSARS changes of 1.5 / 1.8 / 2 points at 3 / 6 / 9 months; the company reports less worsening in the moderate than the advanced group (2 vs 14.5 points, p=0.0345; time point not stated). MRI grey and white matter volumes showed no significant change. Safety: no hOMSC300-related serious adverse events 3–18 months after dosing. ⚠️ Very small and uncontrolled; moderate versus advanced is <b>not</b> a comparison with a control arm; the year of the Japanese registry study used as external reference differs between text and footnote. CT.gov was updated on 2026/12/01 to completed (10 enrolled), with no results posted.",
+      "implication": "→ Early safety-oriented data; the efficacy signal is a company claim without a concurrent control.",
+      "links": [
+        {
+          "label": "Cytora release 2025/05/19 (PR Newswire)",
+          "url": "https://www.prnewswire.com/il/news-releases/cytora-reports-phase-1-data-of-stem-cell-treatment-for-multiple-system-atrophy-302458811.html"
+        },
+        {
+          "label": "Registry ↗ NCT05698017",
+          "url": "https://clinicaltrials.gov/study/NCT05698017"
         }
       ]
     }

@@ -1,5 +1,23 @@
 [
   {
+    "nct": "NCT05698017",
+    "drug": "hOMSC300（異體口腔黏膜幹細胞）",
+    "mechanism": "異體人類口腔黏膜幹細胞鞘內單次注射（細胞治療）",
+    "phase": "Ph1（開放標籤、低／高兩劑量）",
+    "status": "<b>已完成</b>——<b>本站新收錄</b>。登錄 2026-12-01 更新：起始 2022-11-07、主要完成 2025-09-28（實際），<b>實收 10 人</b>，單一站點（以色列特拉維夫 Sourasky 醫學中心）。主要指標為 18 個月治療相關嚴重不良事件與不良事件。登錄尚未張貼結果；公司 2025/05 期中資料見試驗結果。",
+    "sponsor": "Cytora Ltd.（以色列）",
+    "cell": true,
+    "primary": "2025-09-28",
+    "url": "https://clinicaltrials.gov/study/NCT05698017",
+    "en": {
+      "drug": "hOMSC300 (allogeneic oral mucosa stem cells)",
+      "mechanism": "Single intrathecal injection of allogeneic human oral mucosa stem cells (cell therapy)",
+      "phase": "Ph1 (open-label, low and high dose)",
+      "status": "<b>Completed</b> — <b>newly recorded here</b>. Registry updated 2026-12-01: started 2022-11-07, actual primary completion 2025-09-28, <b>10 enrolled</b>, single site (Tel Aviv Sourasky Medical Center, Israel). Primary outcomes are treatment-related serious adverse events and adverse events over 18 months. No results posted to the registry; see Results for the company's May 2025 interim data.",
+      "sponsor": "Cytora Ltd. (Israel)"
+    }
+  },
+  {
     "nct": "NCT06891703",
     "drug": "[18F]ACI-15916（PET造影劑）",
     "mechanism": "α-synuclein病理沉積PET放射配體（非治療藥物），為AC Immune前代候選[18F]ACI-12589之後續開發；[18F]ACI-12589先前第三方報導顯示於MSA-P病人中基底核攝取較對照組與帕金森病患者升高",

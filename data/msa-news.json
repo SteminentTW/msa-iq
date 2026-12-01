@@ -1,5 +1,31 @@
 [
   {
+    "id": "foralumab-early-clinical-2026-11",
+    "date": "2026-11-30",
+    "dateDisplay": "2026/11/30",
+    "level": "info",
+    "tag": "公司公告 · 早期臨床資料",
+    "body": "<b>Tiziana 公布鼻噴 foralumab 開放標籤 Ph2a（NCT06868628）3 名可評估 MSA 受試者的早期資料</b>：公司稱治療第 3～6 個月的 UMSARS 年化惡化速度低於最初 3 個月，TSPO PET 訊號下降，無與藥物相關之嚴重不良事件。",
+    "note": "→ ⚠️ n=3、無對照組、未列臨床指標統計檢定，三人仍持續惡化；屬公司宣稱之初步訊號，尚不能推論療效。",
+    "links": [
+      {
+        "label": "新聞稿轉載 ↗ Manila Times（GlobeNewswire）",
+        "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/tiziana-life-sciences-announces-positive-results-from-phase-2-study-of-nasal-foralumab-in-multiple-system-atrophy-msa/2480024"
+      }
+    ],
+    "en": {
+      "tag": "Company announcement · early clinical data",
+      "body": "<b>Tiziana reported early data from 3 evaluable MSA participants in its open-label Ph2a of nasal foralumab (NCT06868628)</b>: the company states annualised UMSARS progression was slower in treatment months 3–6 than in the first 3 months, TSPO PET signal fell, and there were no drug-related serious adverse events.",
+      "note": "→ ⚠️ n=3, no control group, no statistical testing of the clinical measure, and all three were still progressing; a preliminary company-reported signal that does not support any efficacy conclusion.",
+      "links": [
+        {
+          "label": "Syndicated release ↗ Manila Times (GlobeNewswire)",
+          "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/tiziana-life-sciences-announces-positive-results-from-phase-2-study-of-nasal-foralumab-in-multiple-system-atrophy-msa/2480024"
+        }
+      ]
+    }
+  },
+  {
     "id": "tak341-peer-reviewed-2026-11",
     "date": "2026-11-28",
     "dateDisplay": "2026/11/28",
@@ -125,40 +151,6 @@
         {
           "label": "Formal CT.gov results ↗ NCT05923866",
           "url": "https://clinicaltrials.gov/study/NCT05923866?tab=results"
-        }
-      ]
-    }
-  },
-  {
-    "id": "ion464-status-correction-2026-10",
-    "date": "2026-10-12",
-    "dateDisplay": "2026/10/12",
-    "level": "info",
-    "tag": "試驗登錄更正 · 狀態澄清",
-    "body": "<b>本站追蹤資產例行查核發現，Ionis／Biogen 的 α-synuclein 反義寡核苷酸 ION464（BIIB101）於 MSA 之 Ph1「HORIZON」試驗（NCT04165486），其 ClinicalTrials.gov 登錄現狀與本站此前依 2025/02 多家媒體報導所記錄之「Biogen 宣布終止開發」不一致</b>：登錄最後更新於 2026-04-27（狀態驗證日 2026-04），主辦方現單獨列為 <b>Ionis Pharmaceuticals</b>（不再列 Biogen），整體狀態為<b>收案中</b>，估計主要完成日由原 2025-09 延後為 <b>2027-09</b>。Ionis 官方神經科學產品線網頁亦持續將 ION464 列為 MSA 在研項目之一。",
-    "note": "→ ⚠️ 公開來源未見任何官方聲明解釋此一落差的具體原因（例如 Biogen 是否已將權利歸還 Ionis、由其自行接手續行開發等，均<b>無法核實</b>）；2025/02 Biogen 宣布終止開發 ION464／BIIB101 一事確曾經多家媒體報導，<b>本站不撤銷該歷史記錄</b>，僅依登錄現狀同步更新試驗雷達與在研療法全景之狀態欄，並於此註明兩者並存、尚待官方說明。",
-    "links": [
-      {
-        "label": "試驗登錄 NCT04165486 ↗",
-        "url": "https://clinicaltrials.gov/study/NCT04165486"
-      },
-      {
-        "label": "Ionis 神經科學產品線頁面 ↗",
-        "url": "https://neurology.ionis.com/our-pipeline"
-      }
-    ],
-    "en": {
-      "tag": "Registry update · status clarification",
-      "body": "<b>A routine check of tracked assets found that the ClinicalTrials.gov registration for Ionis/Biogen's alpha-synuclein antisense oligonucleotide ION464 (BIIB101) in its Phase 1 'HORIZON' MSA trial (NCT04165486) now conflicts with this site's prior record — based on February 2025 press coverage — that \"Biogen announced discontinuation.\"</b> The registration was last updated 2026-04-27 (status verified 2026-04), now lists <b>Ionis Pharmaceuticals</b> alone as sponsor (Biogen no longer appears), shows the overall status as <b>Recruiting</b>, and has pushed estimated primary completion from 2025-09 out to <b>2027-09</b>. Ionis's own neuroscience pipeline page also continues to list ION464 among its MSA programmes.",
-      "note": "→ ⚠️ No public source explains the specific reason for this discrepancy (whether Biogen returned rights to Ionis, which then continued development independently, or some other explanation — all <b>cannot be verified</b>); the 2025/02 reports of Biogen discontinuing ION464/BIIB101 were carried by multiple outlets and <b>this site does not retract that historical record</b> — it simply updates the Trial Radar and Therapy Landscape status fields to match the current registration, and flags here that both facts coexist pending an official clarification.",
-      "links": [
-        {
-          "label": "Trial registration NCT04165486 ↗",
-          "url": "https://clinicaltrials.gov/study/NCT04165486"
-        },
-        {
-          "label": "Ionis neuroscience pipeline page ↗",
-          "url": "https://neurology.ionis.com/our-pipeline"
         }
       ]
     }

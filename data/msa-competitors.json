@@ -143,6 +143,47 @@
     }
   },
   {
+    "id": "cytora-homsc300",
+    "category": "cell",
+    "company": "Cytora Ltd.（以色列）",
+    "drug": "hOMSC300",
+    "mechanism": "異體人類口腔黏膜幹細胞（鞘內單次注射）",
+    "phase": "Ph1（NCT05698017）",
+    "status": "已完成（登錄 2026/12/01 更新；實收 10 人，主要完成 2025/09/28），尚未張貼結果",
+    "highlight": true,
+    "relevance": "異體幹細胞療法（鞘內給藥）",
+    "note": "→ 首次人體、開放標籤、單一站點（特拉維夫 Sourasky 醫學中心），低／高兩劑量。公司 2025/05 期中新聞稿稱無相關嚴重不良事件，中度期病人 9 個月 UMSARS 平均變化 2 分。**樣本極小、無對照組，療效訊號為公司宣稱。**",
+    "en": {
+      "company": "Cytora Ltd. (Israel)",
+      "drug": "hOMSC300",
+      "mechanism": "Allogeneic human oral mucosa stem cells (single intrathecal injection)",
+      "phase": "Ph1 (NCT05698017)",
+      "status": "Completed (registry updated 2026/12/01; 10 enrolled, primary completion 2025/09/28); no results posted",
+      "relevance": "Allogeneic stem-cell therapy (intrathecal)",
+      "note": "First-in-human, open-label, single-site (Tel Aviv Sourasky Medical Center), low and high dose. A May 2025 interim company release reported no related serious adverse events and a mean UMSARS change of 2 points at 9 months in moderate-stage patients. **Very small and uncontrolled; the efficacy signal is a company claim.**",
+      "sources": [
+        {
+          "label": "ClinicalTrials NCT05698017",
+          "url": "https://clinicaltrials.gov/study/NCT05698017"
+        },
+        {
+          "label": "Cytora interim release, 2025/05/19",
+          "url": "https://www.prnewswire.com/il/news-releases/cytora-reports-phase-1-data-of-stem-cell-treatment-for-multiple-system-atrophy-302458811.html"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials NCT05698017",
+        "url": "https://clinicaltrials.gov/study/NCT05698017"
+      },
+      {
+        "label": "Cytora 期中新聞稿 2025/05/19",
+        "url": "https://www.prnewswire.com/il/news-releases/cytora-reports-phase-1-data-of-stem-cell-treatment-for-multiple-system-atrophy-302458811.html"
+      }
+    ]
+  },
+  {
     "id": "msc-mayo",
     "company": "Mayo Clinic（學術）",
     "drug": "鞘內自體脂肪 MSC",
@@ -512,13 +553,13 @@
     "status": "收案中",
     "highlight": false,
     "relevance": "免疫調節路線（與 MSC 抗神經發炎機制相鄰）",
-    "note": "→ 以 PET 影像測微膠細胞活化為主要評估。2026/05/14 公司公布前 2 名 MSA 受試者的定量 PET：基底核與視丘攝取顯著下降；2026/07/31 追加公布第 3 名受試者，SUV 降約 34%、SUVR 降約 26%。**累計僅 3 人、開放標籤無對照，尚無臨床療效數據。** 2026/09/30 公司向 FDA 遞交 MSA 適應症孤兒藥資格申請（designation，非核准）。 2026/11/27 年度安全性報告公告：MSA 研究 TILS-025 已 7 人給藥 3～8 週（2.50 病人年），無療效數據。",
+    "note": "→ 以 PET 影像測微膠細胞活化為主要評估。2026/05/14 公司公布前 2 名 MSA 受試者的定量 PET：基底核與視丘攝取顯著下降；2026/07/31 追加公布第 3 名受試者，SUV 降約 34%、SUVR 降約 26%。**累計僅 3 人、開放標籤無對照。** 2026/09/30 公司向 FDA 遞交 MSA 適應症孤兒藥資格申請（designation，非核准）。 2026/11/27 年度安全性報告公告：MSA 研究 TILS-025 載 7 人給藥 3～8 週（2.50 病人年，公告數字彼此無法吻合），無療效數據。 2026/11/30 公司公布 3 名可評估受試者早期資料：治療第 3～6 個月 UMSARS 年化惡化速度低於最初 3 個月（公司宣稱；n=3、無對照、未列統計檢定），詳見試驗結果。",
     "en": {
       "mechanism": "Fully human anti-CD3 monoclonal antibody given nasally; immune modulation reducing microglial activation",
       "phase": "Ph2a (NCT06868628)",
       "status": "Recruiting",
       "relevance": "Immune-modulation route (adjacent to the anti-neuroinflammatory MSC mechanism)",
-      "note": "Microglial activation on PET is the primary measure. On 2026/05/14 the company reported quantitative PET from its first 2 MSA patients: significantly reduced basal ganglia and thalamic uptake; on 2026/07/31 it added a 3rd patient, showing ~34% SUV and ~26% SUVR reduction. **Only 3 patients cumulative, open-label and uncontrolled, with no clinical efficacy data yet.** On 2026/09/30 the company filed with the FDA for orphan drug designation in MSA (a designation filing, not an approval). A 2026/11/27 annual safety report announcement states seven patients in the MSA study TILS-025 have been dosed for 3–8 weeks (2.50 patient-years), with no efficacy data.",
+      "note": "Microglial activation on PET is the primary measure. On 2026/05/14 the company reported quantitative PET from its first 2 MSA patients: significantly reduced basal ganglia and thalamic uptake; on 2026/07/31 it added a 3rd patient, showing ~34% SUV and ~26% SUVR reduction. **Only 3 patients cumulative, open-label and uncontrolled.** On 2026/09/30 the company filed with the FDA for orphan drug designation in MSA (a designation filing, not an approval). A 2026/11/27 annual safety report announcement states seven patients in the MSA study TILS-025 have been dosed for 3–8 weeks (2.50 patient-years; the figures do not reconcile), with no efficacy data. On 2026/11/30 the company reported early data from 3 evaluable patients: slower annualised UMSARS progression in treatment months 3–6 than in the first 3 months (company claim; n=3, uncontrolled, no statistical testing); see Results.",
       "drug": "Foralumab (nasal)",
       "sources": [
         {
@@ -536,6 +577,10 @@
         {
           "label": "Tiziana safety report release, SEC 2026/11/27",
           "url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026124334/ea031370101ex99-1.htm"
+        },
+        {
+          "label": "Tiziana early clinical data release, 2026/11/30",
+          "url": "https://globenewswire.com/news-release/2026/11/30/3411807/0/en/tiziana-life-sciences-announces-positive-results-from-phase-2-study-of-nasal-foralumab-in-multiple-system-atrophy-msa.html"
         }
       ]
     },
@@ -555,6 +600,10 @@
       {
         "label": "Tiziana 安全性年報公告 SEC 2026/11/27",
         "url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026124334/ea031370101ex99-1.htm"
+      },
+      {
+        "label": "Tiziana 早期臨床資料新聞稿 2026/11/30",
+        "url": "https://globenewswire.com/news-release/2026/11/30/3411807/0/en/tiziana-life-sciences-announces-positive-results-from-phase-2-study-of-nasal-foralumab-in-multiple-system-atrophy-msa.html"
       }
     ]
   },
