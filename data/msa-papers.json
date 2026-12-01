@@ -1,5 +1,41 @@
 [
   {
+    "id": "pubmed:43113144",
+    "date": "2026-11-26",
+    "dateDisplay": "2026/11/26",
+    "title": "Exploratory diagnostic and cognitive stratification value of cutaneous phosphorylated α-synuclein and tau217 in Parkinson's disease and multiple system atrophy.",
+    "journal": "Alzheimer's & Dementia · Han Y、Wang Y、…、Zhang Z 等（中國東南大學等）",
+    "tag": "診斷生物標記 · 皮膚切片",
+    "highlight": false,
+    "note": "→ <b>探索性診斷生物標記研究，非療效試驗</b>：納入187人（PD認知正常44人、PD輕度認知障礙27人、PD失智32人、MSA認知正常28人、MSA輕度認知障礙19人、健康對照37人），以小魚際皮膚免疫螢光定量神經纖維密度/長度與皮膚p-α-synuclein、p-tau217。PD與MSA組神經纖維密度/長度均較對照組下降；血管周邊神經p-tau217陽性面積比例可區分PD認知正常與PD輕度認知障礙/失智（校正後AUC 0.754、0.796）。作者結論：PD與MSA均有廣泛皮膚小纖維神經病變，p-tau217與PD認知狀態之關聯需獨立外部驗證。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43113144/",
+    "urlLabel": "論文 ↗ PubMed 43113144",
+    "en": {
+      "tag": "Diagnostic biomarker · skin biopsy",
+      "journal": "Alzheimer's & Dementia · Han Y, Wang Y, …, Zhang Z et al. (Southeast University and others, China)",
+      "note": "→ <b>An exploratory diagnostic biomarker study, not an efficacy trial</b>: 187 participants were enrolled (PD with normal cognition n=44, PD-MCI n=27, PD dementia n=32, MSA with normal cognition n=28, MSA-MCI n=19, healthy controls n=37); hypothenar skin immunofluorescence quantified nerve fibre density/length and cutaneous p-α-synuclein and p-tau217. Both PD and MSA groups showed reduced nerve fibre density/length versus controls; the vessel-nerve p-tau217-positive area fraction distinguished PD with normal cognition from PD-MCI/dementia (adjusted AUC 0.754 and 0.796). The authors conclude that both PD and MSA show widespread cutaneous small-fibre neuropathy, and that the association between p-tau217 and cognitive status in PD requires independent external validation.",
+      "urlLabel": "Paper ↗ PubMed 43113144"
+    }
+  },
+  {
+    "id": "pubmed:43115241",
+    "date": "2026-11-16",
+    "dateDisplay": "2026/11/16",
+    "title": "Case Report: Cerebellar ataxia with serum anti-GluK2 positivity and a multiple system atrophy-like phenotype: a longitudinal diagnostic dilemma.",
+    "journal": "Frontiers in Immunology · He L、Cong L、Liu Z、Cheng M（北京大學人民醫院）",
+    "tag": "鑑別診斷 · 病例報告",
+    "highlight": false,
+    "note": "→ <b>單一病例報告，非群體研究</b>：53歲女性以小腦性共濟失調起病，血清anti-GluK2抗體兩次陽性（腦脊髓液陰性），經類固醇脈衝治療步態曾改善；追蹤期間抗體轉陰但共濟失調惡化，併發構音障礙、小腦萎縮加劇、姿態性低血壓與殘尿量增加，血清α-synuclein種子擴增檢測（SAA）呈陽性，臨床懷疑轉向MSA小腦型（MSA-C）。作者強調此案例顯示自體免疫相關小腦症候群與MSA-C樣神經退化在長期追蹤中鑑別之困難，隨證據累積應重新評估原始診斷。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43115241/",
+    "urlLabel": "論文 ↗ PubMed 43115241",
+    "en": {
+      "tag": "Differential diagnosis · case report",
+      "journal": "Frontiers in Immunology · He L, Cong L, Liu Z, Cheng M (Peking University People's Hospital, China)",
+      "note": "→ <b>A single case report, not a population study</b>: a 53-year-old woman presented with cerebellar ataxia and tested positive twice for serum anti-GluK2 antibody (CSF negative); gait improved after steroid pulse therapy. During follow-up the antibody became undetectable but ataxia worsened, with dysarthria, progressive cerebellar atrophy, orthostatic hypotension and increased post-void residual volume; a serum α-synuclein seed amplification assay (SAA) was positive, shifting clinical suspicion toward MSA of the cerebellar type (MSA-C). The authors highlight the longitudinal difficulty of distinguishing an autoimmune cerebellar syndrome from MSA-C-like neurodegeneration, and the need to reassess the initial diagnosis as evidence accumulates.",
+      "urlLabel": "Paper ↗ PubMed 43115241"
+    }
+  },
+  {
     "id": "pubmed:43106059",
     "date": "2026-11-28",
     "dateDisplay": "2026/11/28",
