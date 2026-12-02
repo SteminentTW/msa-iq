@@ -1,5 +1,59 @@
 [
   {
+    "id": "pubmed:43118135",
+    "date": "2026-12-01",
+    "dateDisplay": "2026/12/01",
+    "title": "Validation of Orthostatic Hypotension in MDS Diagnostic Criteria for Multiple System Atrophy.",
+    "journal": "Eur Neurol 2026;89(5):221-229 doi:10.1159/000553181 · Yoshizaki S、Yamanaka Y、Kuwabara S 等（日本・千葉大學）",
+    "tag": "診斷準則驗證 · 姿位性低血壓 · 鑑別診斷",
+    "highlight": false,
+    "note": "→ 回顧性分析451名病人（臨床極可能MSA 107人、PD 223人、DLB 89人、純自主神經衰竭PAF 32人），以2022年MDS準則與舊版Gilman準則分別評估神經性姿位性低血壓（OH）。<b>MDS準則偵測MSA之OH敏感度64.5%，顯著高於Gilman準則之39.3%（p&lt;0.001）</b>；惟MDS準則同樣於PD（39.0%）、DLB（67.4%）、PAF（87.5%）測得OH，顯示OH本身無法區分各類突觸核蛋白病。<b>平躺後起立血壓反彈（overshoot）於MSA僅6.5%，低於DLB（21.3%，p=0.002）與PAF（28.1%，p&lt;0.001）</b>，作者認為此現象或可輔助鑑別。⚠️ 屬診斷準則驗證研究，非藥物療效試驗。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43118135/",
+    "urlLabel": "論文 ↗ PubMed 43118135",
+    "en": {
+      "tag": "Diagnostic criteria validation · orthostatic hypotension · differential diagnosis",
+      "journal": "Eur Neurol 2026;89(5):221-229, doi:10.1159/000553181 · Yoshizaki S, Yamanaka Y, Kuwabara S et al. (Chiba University, Japan)",
+      "note": "→ A retrospective review of 451 patients (107 clinically probable MSA, 223 PD, 89 DLB, 32 pure autonomic failure/PAF) assessed neurogenic orthostatic hypotension (OH) using both the 2022 MDS criteria and the older Gilman criteria. <b>The MDS criteria detected OH in MSA with 64.5% sensitivity, significantly higher than the Gilman criteria's 39.3% (P&lt;0.001)</b>; however, the MDS criteria also detected OH in PD (39.0%), DLB (67.4%) and PAF (87.5%), showing OH alone cannot distinguish between these synucleinopathies. <b>Systolic blood-pressure overshoot on standing occurred in only 6.5% of MSA patients, lower than in DLB (21.3%, P=0.002) and PAF (28.1%, P&lt;0.001)</b>, which the authors suggest may aid differentiation. ⚠️ A diagnostic-criteria validation study, not a drug efficacy trial.",
+      "urlLabel": "Paper ↗ PubMed 43118135"
+    }
+  },
+  {
+    "id": "pubmed:43115241",
+    "date": "2026-11-16",
+    "dateDisplay": "2026/11/16",
+    "title": "Case Report: Cerebellar ataxia with serum anti-GluK2 positivity and a multiple system atrophy-like phenotype: a longitudinal diagnostic dilemma.",
+    "journal": "Front Immunol 2026;17:1974711 doi:10.3389/fimmu.2026.1974711 · He L、Cong L、Cheng M 等（中國・北京大學人民醫院）；PMC13817166",
+    "tag": "病例報告 · 自體免疫 · MSA-C 鑑別診斷",
+    "highlight": false,
+    "note": "→ 單一病例報告：53歲女性初始以小腦性共濟失調為主要表現，MRI見小腦萎縮與熱十字包徵（hot cross bun sign），血清anti-GluK2 IgG兩次檢出陽性（腦脊髓液則為陰性），予類固醇脈衝治療後步態曾改善，初步診斷為自體免疫性小腦症候群。追蹤期間anti-GluK2轉為陰性，惟共濟失調續惡化，併發構音障礙、小腦腳異常、姿位性低血壓與殘尿量增加；<b>血清α-synuclein種子增殖檢測（SAA）呈陽性</b>，提高MSA小腦型（MSA-C）之臨床懷疑。作者強調此案例顯示自體抗體相關小腦症候群與MSA-C神經退化之長期鑑別困難，需隨證據累積重新評估初始診斷。⚠️ 單一病例，非藥物療效研究，供鑑別診斷參考。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43115241/",
+    "urlLabel": "論文 ↗ PubMed 43115241",
+    "en": {
+      "tag": "Case report · autoimmunity · MSA-C differential diagnosis",
+      "journal": "Front Immunol 2026;17:1974711, doi:10.3389/fimmu.2026.1974711 · He L, Cong L, Cheng M et al. (Peking University People's Hospital, China); PMC13817166",
+      "note": "→ A single case report: a 53-year-old woman initially presented predominantly with cerebellar ataxia, with MRI showing cerebellar atrophy and a hot cross bun sign; serum anti-GluK2 IgG was positive twice (CSF testing was negative), and her gait improved after steroid pulse therapy, favoring an initial diagnosis of immune-mediated cerebellar syndrome. During follow-up, anti-GluK2 became undetectable, yet ataxia worsened further with dysarthria, middle cerebellar peduncle abnormalities, orthostatic hypotension and increased postvoid residual urine; <b>an exploratory serum alpha-synuclein seed amplification assay (SAA) was positive</b>, raising clinical suspicion of the cerebellar subtype of MSA (MSA-C). The authors highlight the long-term difficulty of distinguishing antibody-associated cerebellar syndromes from MSA-C neurodegeneration, and the need to reassess initial diagnoses as evidence accumulates. ⚠️ A single case, not a drug efficacy study; included for differential-diagnosis reference.",
+      "urlLabel": "Paper ↗ PubMed 43115241"
+    }
+  },
+  {
+    "id": "pubmed:43113144",
+    "date": "2026-11-01",
+    "dateDisplay": "2026/11",
+    "title": "Exploratory diagnostic and cognitive stratification value of cutaneous phosphorylated α-synuclein and tau217 in Parkinson's disease and multiple system atrophy.",
+    "journal": "Alzheimers Dement 2026;22(11):e72040 doi:10.1002/alz.72040 · Han Y、Wang Y、Zhang Z 等（中國・東南大學）；PMC13819823",
+    "tag": "生物標記 · 皮膚切片 · 認知分層",
+    "highlight": false,
+    "note": "→ 收案187人：PD認知正常44人、PD輕度認知障礙27人、PD失智32人、MSA認知正常28人、MSA輕度認知障礙19人、健康對照37人。以小魚際皮膚免疫螢光定量神經纖維密度／長度與皮內磷酸化α-synuclein（p-α-syn）、磷酸化tau217（p-tau217）。<b>PD與MSA兩組之神經纖維密度與長度均較健康對照顯著下降</b>；血管周圍神經p-tau217陽性面積比可區分PD認知正常與PD輕度認知障礙／失智（AUC 0.863、0.829），經多重檢定校正與bootstrap內部驗證後仍顯著（校正後AUC 0.754、0.796）。作者結論PD與MSA均有廣泛皮膚小纖維神經病變，p-tau217與PD認知狀態之關聯需外部獨立驗證。⚠️ 探索性研究，MSA族群未見同等顯著之認知分層關聯，非藥物療效試驗。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43113144/",
+    "urlLabel": "論文 ↗ PubMed 43113144",
+    "en": {
+      "tag": "Biomarker · skin biopsy · cognitive stratification",
+      "journal": "Alzheimers Dement 2026;22(11):e72040, doi:10.1002/alz.72040 · Han Y, Wang Y, Zhang Z et al. (Southeast University, China); PMC13819823",
+      "note": "→ Enrolled 187 participants: PD with normal cognition (n=44), PD with mild cognitive impairment (n=27), PD dementia (n=32), MSA with normal cognition (n=28), MSA with mild cognitive impairment (n=19), and healthy controls (n=37). Hypothenar skin immunofluorescence quantified nerve fiber density/length and intradermal phosphorylated alpha-synuclein (p-alpha-syn) and phosphorylated tau217 (p-tau217). <b>Both PD and MSA groups showed significantly reduced nerve fiber density and length versus healthy controls</b>; the vessel-nerve p-tau217-positive area fraction distinguished PD with normal cognition from PD with mild cognitive impairment/dementia (AUC 0.863 and 0.829), remaining significant after multiple-testing correction and bootstrap internal validation (optimism-corrected AUCs 0.754, 0.796). The authors conclude both PD and MSA show widespread cutaneous small-fiber neuropathy, and that the p-tau217/cognition association in PD requires independent external validation. ⚠️ An exploratory study; no comparably significant cognitive-stratification association was found in the MSA group, and this is not a drug efficacy trial.",
+      "urlLabel": "Paper ↗ PubMed 43113144"
+    }
+  },
+  {
     "id": "pubmed:43106059",
     "date": "2026-11-28",
     "dateDisplay": "2026/11/28",
