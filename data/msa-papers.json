@@ -1,5 +1,41 @@
 [
   {
+    "id": "pubmed:42587236",
+    "date": "2026-12-01",
+    "dateDisplay": "2026/12",
+    "title": "Cutaneous alpha-synuclein deposition informs autonomic function in individuals with early-stage multiple system atrophy.",
+    "journal": "Clin Auton Res 2026;36(6):673-682 doi:10.1007/s10286-026-01235-y · Trujillo P、Mann L、Bellaire B、Freeman R、Levine T、Gibbons CH、Cooper A、Wong C、Stamler D、Claassen DO",
+    "tag": "生物標記 · 皮膚切片 · 自主神經功能",
+    "highlight": false,
+    "note": "→ 17名可能診斷為早期MSA之病人接受12個月追蹤，皮膚神經切片之磷酸化α-synuclein（p-α-syn）沉積隨時間增加，且與姿位性收縮壓下降幅度及姿位性／自主神經症狀量表分數相關；頸後部位切片之自主神經相關性較股部切片為強。<b>未見與整體疾病嚴重度或神經絲輕鏈（NfL）之關聯</b>。2名血清α-synuclein種子增殖檢測（SAA）陰性者，皮膚切片仍檢出沉積。作者認為皮膚切片或可輔助診斷、監測病程進展與試驗受試者分層。⚠️ 樣本小（n=17）、屬相關性分析，非藥物療效試驗。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42587236/",
+    "urlLabel": "論文 ↗ PubMed 42587236",
+    "en": {
+      "tag": "Biomarker · skin biopsy · autonomic function",
+      "journal": "Clin Auton Res 2026;36(6):673-682, doi:10.1007/s10286-026-01235-y · Trujillo P, Mann L, Bellaire B, Freeman R, Levine T, Gibbons CH, Cooper A, Wong C, Stamler D, Claassen DO",
+      "note": "→ A 12-month follow-up of 17 patients with probable early-stage MSA found that phosphorylated alpha-synuclein (p-alpha-syn) deposits on skin nerve biopsy increased over time and correlated with the magnitude of orthostatic systolic blood-pressure drop and with orthostatic/autonomic symptom questionnaire scores; posterior cervical biopsy sites showed stronger autonomic correlations than distal thigh sites. <b>No association was found with global disease severity or neurofilament light chain (NfL)</b>. Two participants with negative serum alpha-synuclein seed amplification assays (SAA) still had skin deposits. The authors suggest skin biopsy may aid diagnosis, progression monitoring and trial-participant stratification. ⚠️ A small (n=17) correlational study, not a drug efficacy trial.",
+      "urlLabel": "Paper ↗ PubMed 42587236"
+    }
+  },
+  {
+    "id": "pubmed:42475080",
+    "date": "2026-12-01",
+    "dateDisplay": "2026/12",
+    "title": "QSM-derived substantia nigra susceptibility-to-volume ratio for distinguishing progressive supranuclear palsy from Parkinson's disease and multiple system atrophy.",
+    "journal": "J Magn Reson Imaging 2026;64(6):1677-1689 doi:10.1002/jmri.70459 · Candan HE、Jo S、Myratgeldyyev N、Tessema AW、Lee H 等（含編輯評論 doi:10.1002/jmri.70463）",
+    "tag": "影像生物標記 · 定量磁敏感圖 · 鑑別診斷",
+    "highlight": false,
+    "note": "→ 回顧性研究，3T MRI收案PD病人123人、MSA病人48人、PSP病人22人，另設外部驗證世代。以定量磁敏感圖（QSM）測得之黑質磁化率／體積比，PSP病人顯著高於MSA病人（尤其MSA帕金森型MSA-P）；併入橋腦測量後，區分PSP與MSA之AUC達0.88；外部驗證世代中，區分PSP與健康對照／PD之敏感度達100%、特異度80%。作者結論此QSM指標可作為常規T1影像評估帕金森症候群之輔助工具。⚠️ 屬鑑別診斷影像研究，非藥物療效試驗，MSA族群（n=48）主要作為對照／比較組，而非研究主體。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42475080/",
+    "urlLabel": "論文 ↗ PubMed 42475080",
+    "en": {
+      "tag": "Imaging biomarker · quantitative susceptibility mapping · differential diagnosis",
+      "journal": "J Magn Reson Imaging 2026;64(6):1677-1689, doi:10.1002/jmri.70459 · Candan HE, Jo S, Myratgeldyyev N, Tessema AW, Lee H et al. (with an accompanying editorial, doi:10.1002/jmri.70463)",
+      "note": "→ A retrospective study using 3T MRI in 123 PD patients, 48 MSA patients and 22 PSP patients, with a separate external validation cohort. A quantitative susceptibility mapping (QSM)-derived substantia nigra susceptibility-to-volume ratio was significantly higher in PSP than in MSA patients (particularly the parkinsonian subtype, MSA-P); combined with a pons measurement, it distinguished PSP from MSA with an AUC of 0.88, and in the external validation cohort reached 100% sensitivity and 80% specificity for separating PSP from healthy controls/PD. The authors conclude this QSM measure can complement standard T1-weighted imaging in assessing parkinsonism. ⚠️ A differential-diagnosis imaging study, not a drug efficacy trial; the MSA cohort (n=48) serves mainly as a comparison group rather than the primary study population.",
+      "urlLabel": "Paper ↗ PubMed 42475080"
+    }
+  },
+  {
     "id": "pubmed:43118135",
     "date": "2026-12-01",
     "dateDisplay": "2026/12/01",

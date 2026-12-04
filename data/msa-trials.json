@@ -497,5 +497,23 @@
       "status": "Newly surfaced by active scanning (not previously logged on this platform). <b>Active, not recruiting</b>; started 2012/10 with 30 participants actually enrolled; design spans several dose and dosing-frequency arms (single dose, two doses, ten doses every six months, etc.); estimated primary completion 2027/03. This is an earlier, smaller-scale precursor to this site's already-logged follow-on trial from the same institution (NCT05167721, a Ph2 randomised, double-blind, adaptive design); <b>no public efficacy results have been reported yet</b>.",
       "sponsor": "Mayo Clinic"
     }
+  },
+  {
+    "nct": "NCT07640555",
+    "drug": "[18F]MODAG-009（PET造影劑）",
+    "mechanism": "α-synuclein病理沉積PET放射配體（非治療藥物）；為MODAG GmbH既有候選[11C]MODAG-005（本站已收錄NCT07640542）之後續／姊妹造影劑開發，登錄未進一步說明兩者之結構或配體差異",
+    "phase": "Early Ph1（開放標籤、單一中心、單組、非隨機之診斷性試驗）",
+    "status": "<b>收案中</b>——<b>本站新收錄</b>。登錄最後更新 <b>2026-12-04（本次掃描當日）</b>，實際啟動 2026-05-13。收 <b>PD、MSA 與健康受試者三組</b>，估計收案 13 人，單一站點（美國；XingImaging, LLC 與 Institute for Neurodegenerative Disorders 協作）。主要指標為注射後 3 小時內各組腦區標準化攝取值比（SUVR）。⚠️ <b>目前無任何 [18F]MODAG-009 本身之診斷準確度或攝取量結果公開讀出</b>，不得援引既有 MODAG-005 之結果推論本化合物表現。",
+    "sponsor": "MODAG GmbH",
+    "cell": false,
+    "primary": "2027-05",
+    "url": "https://clinicaltrials.gov/study/NCT07640555",
+    "en": {
+      "drug": "[18F]MODAG-009 (PET imaging agent)",
+      "mechanism": "PET radioligand for α-synuclein pathology (not a therapeutic); a follow-on/sister tracer to MODAG GmbH's existing candidate [11C]MODAG-005 (already tracked here as NCT07640542), with the registration not detailing the structural or ligand differences between the two",
+      "phase": "Early Phase 1 (open-label, single-centre, single-group, non-randomised diagnostic study)",
+      "status": "<b>Recruiting</b> — <b>newly recorded here</b>. Registration last updated <b>2026-12-04 (the date of this scan)</b>, with an actual start of 2026-05-13. Enrolling <b>PD, MSA and healthy-volunteer groups</b>, estimated enrolment of 13, at a single U.S. site (with collaborators XingImaging, LLC and the Institute for Neurodegenerative Disorders). The primary outcome is standardised uptake value ratio (SUVR) by brain region across groups, measured up to 3 hours post-injection. ⚠️ <b>No diagnostic-accuracy or uptake results for [18F]MODAG-009 itself have been published</b>; its performance should not be inferred from results on the earlier MODAG-005 compound.",
+      "sponsor": "MODAG GmbH"
+    }
   }
 ]
