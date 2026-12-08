@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43152737",
+    "date": "2026-12-08",
+    "dateDisplay": "2026/12",
+    "title": "Biomarkers and Prognostic Factors in Multiple System Atrophy: A Protocol for a Three-Year, Multicenter, Prospective, Longitudinal Cohort Study in Japan and South Korea.",
+    "journal": "Neuroepidemiology 2026（線上優先出版 2026/10/24）doi:10.1159/ned/adwag055 · Park J、Kim HT、Watanabe H、Hattori N、Lee PH、Jang W 等（日韓 22 家中心）",
+    "tag": "自然史 · 前驅期 MSA · 研究計畫書",
+    "highlight": false,
+    "note": "→ 日韓多中心前驅期 MSA 世代研究之<b>計畫書</b>（登錄號 KCT0011830）。第一階段為回顧性分析：起初疑似但未確診、後來才確診為 probable／clinically established MSA 的病人，描繪早期臨床、影像與自主神經特徵；第二階段為前瞻性世代，收案 30–80 歲之單一系統 MSA、依 MDS 準則之 possible prodromal MSA、或純自主神經衰竭（PAF）病人，每 6 個月採血、每年採腦脊髓液，追蹤最長 36 個月，以找出轉為確診 MSA 的預測因子（含 α-synuclein 菌株與基因分析）。作者稱為東亞首個跨國前驅期 MSA 縱貫世代，並定位為未來疾病修飾試驗的平台。⚠️ 僅為計畫書，<b>尚無任何結果數據</b>，摘要未載收案目標人數。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152737/",
+    "urlLabel": "論文 ↗ PubMed 43152737",
+    "en": {
+      "tag": "Natural history · prodromal MSA · study protocol",
+      "journal": "Neuroepidemiology 2026 (online ahead of print 2026/10/24), doi:10.1159/ned/adwag055 · Park J, Kim HT, Watanabe H, Hattori N, Lee PH, Jang W et al. (22 centres in Japan and South Korea)",
+      "note": "→ A <b>study protocol</b> for a Japan–South Korea multicentre prodromal-MSA cohort (registration KCT0011830). Phase 1 is a retrospective analysis of patients initially suspected but not diagnosed with MSA who were later confirmed as probable/clinically established MSA, to delineate early clinical, imaging and autonomic features; Phase 2 is a prospective cohort enrolling patients aged 30–80 with mono-system MSA, possible prodromal MSA by MDS criteria, or pure autonomic failure, with blood sampling every 6 months and CSF annually for up to 36 months, to identify predictors of conversion to established MSA (including alpha-synuclein strain and genetic analyses). The authors describe it as the first multinational prodromal-MSA longitudinal cohort in East Asia and position it as a platform for future disease-modifying trials. ⚠️ Protocol only — <b>no results yet</b>; the abstract does not state a target enrolment.",
+      "urlLabel": "Paper ↗ PubMed 43152737"
+    }
+  },
+  {
     "id": "pubmed:42587236",
     "date": "2026-12-01",
     "dateDisplay": "2026/12",
