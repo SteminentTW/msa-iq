@@ -1,5 +1,41 @@
 [
   {
+    "id": "pubmed:43152962",
+    "date": "2026-12-08",
+    "dateDisplay": "2026/12",
+    "title": "Screening Performance of the Swallowing Disturbance Questionnaire for Videofluoroscopic Dysphagia in Multiple System Atrophy: A Retrospective Study.",
+    "journal": "Dysphagia 2026/12/08（線上優先出版）doi:10.1007/s00455-026-11031-5 · Kang J、Lee U、Lee S、Kim HJ、Oh BM、Seo HG（首爾大學醫院）",
+    "tag": "量表驗證 · 吞嚥困難 · 篩檢工具",
+    "highlight": false,
+    "note": "→ 回顧性分析80名MSA病人同時完成吞嚥障礙問卷（SDQ）與螢光透視吞嚥檢查（VFSS）。<b>原為帕金森氏症設計之SDQ常規切點（≥11）用於MSA族群區分力有限（AUC 0.590）</b>，先前提出之MSA專用子分數亦僅中等區分力（AUC 0.599）。探索性五題組合於MSA-P+族群敏感度達0.818（AUC 0.672），但作者強調須外部驗證。⚠️ 屬篩檢工具驗證研究，非藥物療效試驗。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152962/",
+    "urlLabel": "論文 ↗ PubMed 43152962",
+    "en": {
+      "tag": "Scale validation · dysphagia · screening tool",
+      "journal": "Dysphagia 2026/12/08 (online ahead of print), doi:10.1007/s00455-026-11031-5 · Kang J, Lee U, Lee S, Kim HJ, Oh BM, Seo HG (Seoul National University Hospital)",
+      "note": "→ A retrospective review of 80 MSA patients who completed both the Swallowing Disturbance Questionnaire (SDQ) and videofluoroscopic swallowing study (VFSS). <b>The conventional Parkinson's-derived SDQ cutoff (≥11) showed limited discrimination in the MSA cohort (AUC 0.590)</b>; a previously proposed MSA-specific subscore performed only modestly better (AUC 0.599). An exploratory five-item combination reached 0.818 sensitivity (AUC 0.672) in the MSA-P+ subgroup, though the authors stress external validation is needed. ⚠️ A screening-tool validation study, not a drug efficacy trial.",
+      "urlLabel": "Paper ↗ PubMed 43152962"
+    }
+  },
+  {
+    "id": "pubmed:43157110",
+    "date": "2026-12-08",
+    "dateDisplay": "2026/12",
+    "title": "Depression Preceding the First Documented Signs of Parkinsonism in Clinically Probable Parkinsonian-Type Multiple System Atrophy: A Case Report.",
+    "journal": "Cureus 2026/12/08，18(12):e120860 doi:10.7759/cureus.120860 · Laraj K、El Jabiry SE、Koreda H、Oneib B（Mohammed First University, Oujda）",
+    "tag": "病例報告 · 早期表現 · 憂鬱症狀",
+    "highlight": false,
+    "note": "→ 單一病例報告：55歲女性先以兩年憂鬱症候群及燒灼性腿痛就診，對SSRI／SNRI反應不佳，第9週始記錄到運動遲緩、僵硬與症狀性姿位性低血壓，腦部MRI顯示腦萎縮伴腦室擴大，臨床診斷為帕金森型MSA（符合2022 MDS準則之<b>臨床極可能</b>等級，但排除準則未完整評估）。病人於約6個月後失去追蹤。作者僅提出假說性觀察，<b>不證明憂鬱為MSA之早期表現</b>，提醒晚發性憂鬱合併運動或姿位性徵象應轉介神經科評估。⚠️ 單一病例，非藥物療效研究。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43157110/",
+    "urlLabel": "論文 ↗ PubMed 43157110",
+    "en": {
+      "tag": "Case report · early presentation · depressive symptoms",
+      "journal": "Cureus 2026/12/08, 18(12):e120860, doi:10.7759/cureus.120860 · Laraj K, El Jabiry SE, Koreda H, Oneib B (Mohammed First University, Oujda)",
+      "note": "→ A single case report: a 55-year-old woman presented with a two-year depressive syndrome and burning leg pain, with poor response to an SSRI then an SNRI; bradykinesia, rigidity and symptomatic orthostatic hypotension were first documented at week 9, and brain MRI showed cerebral atrophy with ventricular dilatation, leading to a clinical diagnosis of parkinsonian-type MSA (meeting the <b>clinically probable</b> level of the 2022 MDS criteria, though exclusion criteria were incompletely assessed). The patient was lost to follow-up after about 6 months. The authors frame this as a hypothesis-generating observation only, <b>not proof that depression was an early MSA manifestation</b>, and note that late-onset depression with motor or orthostatic signs warrants neurological referral. ⚠️ A single case report, not a drug efficacy study.",
+      "urlLabel": "Paper ↗ PubMed 43157110"
+    }
+  },
+  {
     "id": "pubmed:43152737",
     "date": "2026-12-08",
     "dateDisplay": "2026/12",
