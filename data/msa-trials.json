@@ -18,6 +18,24 @@
     }
   },
   {
+    "nct": "NCT06098612",
+    "drug": "[11C]SY08（PET造影劑）",
+    "mechanism": "α-synuclein纖維化病理沉積PET放射配體（非治療藥物）",
+    "phase": "Early Ph1（靜脈單次注射、開放標籤之腦部PET造影試驗）",
+    "status": "收案中——<b>本站新收錄</b>。登錄最後更新 2026-12-09（本次掃描當日），起始 2024-05-01，已進行逾兩年半。估計收案40人，分帕金森病、MSA、路易體失智症與健康受試者四組，單一站點（美國麻州總醫院）。主要指標為腦部攝取量、分布與動力學（區分病人組與健康對照組），另評估健康受試者之人體劑量學。⚠️ 目前無任何[11C]SY08本身之診斷準確度或攝取量結果公開讀出。",
+    "sponsor": "Massachusetts General Hospital",
+    "cell": false,
+    "primary": "",
+    "url": "https://clinicaltrials.gov/study/NCT06098612",
+    "en": {
+      "drug": "[11C]SY08 (PET imaging agent)",
+      "mechanism": "PET radioligand for aggregated α-synuclein fibrils (not a therapeutic)",
+      "phase": "Early Ph1 (open-label brain PET imaging study, single intravenous bolus injection)",
+      "status": "Recruiting — <b>newly recorded here</b>. Registration last updated 2026-12-09 (the date of this scan); started 2024-05-01, now running over two and a half years. Estimated enrolment of 40 across four groups — Parkinson's disease, MSA, dementia with Lewy bodies, and healthy controls — at a single U.S. site (Massachusetts General Hospital). Primary outcomes are brain uptake, distribution and kinetics (compared between patient and healthy-control groups), plus human dosimetry in healthy subjects. ⚠️ No diagnostic-accuracy or uptake results for [11C]SY08 itself have been published.",
+      "sponsor": "Massachusetts General Hospital"
+    }
+  },
+  {
     "nct": "NCT06891703",
     "drug": "[18F]ACI-15916（PET造影劑）",
     "mechanism": "α-synuclein病理沉積PET放射配體（非治療藥物），為AC Immune前代候選[18F]ACI-12589之後續開發；[18F]ACI-12589先前第三方報導顯示於MSA-P病人中基底核攝取較對照組與帕金森病患者升高",
