@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-10",
+    "dateDisplay": "2026/12/10",
+    "tag": "每日掃描 · 新增文獻 · events週檢",
+    "level": "info",
+    "body": "上次真正發布為2026-12-09，缺口0天，屬正常每日掃描，無需補跑。<b>ClinicalTrials.gov</b>廣掃（query.cond=multiple+system+atrophy，RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING，近40筆）：候選筆逐一核對適應症後，兩筆非療效試驗（NCT07827963記憶認知觀察性研究、NCT06596746多疾病生物標記登錄）屬觀察性/非療效研究，依準則排除；其餘皆已收錄或為SMA/DMD/FSHD等字面誤命中，<b>無新增試驗</b>。<b>PubMed</b>（\"multiple system atrophy\"[Title]，近7天）：4筆中2筆（吞嚥困難SDQ量表驗證、憂鬱先驅症狀病例報告）前次已收錄；<b>新增1筆</b>——Brain期刊讀者投書與原作者回覆（doi:10.1093/brain/awag436／awag437），針對本站已收錄之BIN1 AGG重複擴增原始研究提出學術討論；因兩篇均無摘要、全文訂閱牆後，本站僅記錄其存在與主題，不代為轉述具體論點。<b>公司新聞掃描</b>（Alterity／Lundbeck／Tiziana／Teva／Ono／Ionis／Mayo，近7天）：均無新進展，現有記錄仍為最新狀態。<b>events週檢</b>：International MSA Congress（Mission MSA）官網更新，<b>徵稿已於2026/11開放</b>，已同步至會議雷達；MDS 2027年會資訊未變。",
+    "link": {"tab": "si", "anchor": "litradar"},
+    "en": {
+      "tag": "Daily scan · paper added · events weekly check",
+      "body": "The last genuine publish was 2026-12-09, a 0-day gap, so this is a normal daily scan with no backfill needed. <b>ClinicalTrials.gov</b> broad sweep (query.cond=multiple+system+atrophy, RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING, ~40 records): after checking each candidate's actual condition, two non-therapeutic studies (NCT07827963, an observational memory/cognition study, and NCT06596746, a multi-disease biomarker registry) were excluded as observational/non-therapeutic per the site's rules; all others were either already tracked or literal 'atrophy' false positives (SMA/DMD/FSHD) — <b>no new trials added</b>. <b>PubMed</b> (\"multiple system atrophy\"[Title], last 7 days): of 4 hits, 2 (a dysphagia SDQ scale-validation study and a depression-prodrome case report) were already recorded; <b>1 new entry added</b> — a Letter to the Editor and the original authors' reply in Brain (doi:10.1093/brain/awag436 / awag437) discussing the BIN1 AGG repeat-expansion study already tracked here; since neither piece has an abstract and the full text is paywalled, this site records only their existence and topic without restating specific arguments. <b>Company news scan</b> (Alterity, Lundbeck, Tiziana, Teva, Ono, Ionis, Mayo; last 7 days): no new developments found; existing records remain current. <b>Weekly events check</b>: the International MSA Congress (Mission MSA) site now states its <b>Call for Abstracts opened in November 2026</b>, now reflected in the events radar; MDS 2027 details unchanged."
+    }
+  },
+  {
     "date": "2026-12-09",
     "dateDisplay": "2026/12/09",
     "tag": "每日掃描",

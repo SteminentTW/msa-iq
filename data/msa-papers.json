@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43162434",
+    "date": "2026-12-10",
+    "dateDisplay": "2026/12/10",
+    "title": "Separating BIN1 repeat expansion from BIN1 aggregation in multiple system atrophy.",
+    "journal": "Brain 2026/12/10（線上優先出版，讀者投書 Letter to the Editor）doi:10.1093/brain/awag436 · Chard T、Lin J、Sheng H（溫州醫科大學附屬第二醫院神經外科）",
+    "tag": "讀者投書 · BIN1致病機轉 · 學術討論",
+    "highlight": false,
+    "note": "→ 針對本站已收錄之BIN1 AGG重複擴增原始研究（Kume等，報告MSA病理確診世代中BIN1重複擴增與BIN1蛋白聚集之關聯），本篇讀者投書從標題判斷主張應將「重複擴增」與「BIN1蛋白聚集」視為兩個可分離的現象；原作者已於同日提出回覆（Reply，doi:10.1093/brain/awag437，PubMed 43162232）。⚠️ <b>兩篇皆為Letter to the Editor形式、未附摘要，全文需訂閱方可閱覽</b>，公開管道查無具體論點與數據，本站僅記錄此學術書信往來之存在與主題，<b>無法核實</b>雙方具體論證內容，不代為轉述或評斷。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162434/",
+    "urlLabel": "論文 ↗ PubMed 43162434",
+    "en": {
+      "tag": "Letter to the editor · BIN1 pathogenesis · academic discussion",
+      "journal": "Brain 2026/12/10 (online ahead of print, Letter to the Editor), doi:10.1093/brain/awag436 · Chard T, Lin J, Sheng H (Dept. of Neurosurgery, The Second Affiliated Hospital of Wenzhou Medical University)",
+      "note": "→ A letter to the editor responding to the BIN1 AGG repeat-expansion study already tracked on this site (Kume et al., reporting an association between BIN1 repeat expansion and BIN1 protein aggregation in a pathologically confirmed MSA cohort); based on its title, this letter argues that the repeat expansion and BIN1 aggregation should be treated as separable phenomena. The original authors published a same-day reply (doi:10.1093/brain/awag437, PubMed 43162232). ⚠️ <b>Both pieces are Letters to the Editor with no abstract, and the full text requires a subscription</b>; no specific arguments or data are available through public channels, so this site records only the existence and subject of this scientific exchange and <b>cannot verify</b> either side's substantive claims.",
+      "urlLabel": "Paper ↗ PubMed 43162434"
+    }
+  },
+  {
     "id": "pubmed:43152962",
     "date": "2026-12-08",
     "dateDisplay": "2026/12",
