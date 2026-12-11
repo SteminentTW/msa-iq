@@ -1,5 +1,31 @@
 [
   {
+    "id": "xs411cn-recruiting-2026-12",
+    "date": "2026-12-11",
+    "dateDisplay": "2026/12/11",
+    "level": "info",
+    "tag": "試驗狀態變更 · 收案開始",
+    "body": "<b>每日掃描發現 XellSmart 之細胞替代療法 XS411CN（多巴胺神經前驅細胞，立體定位腦內雙側殼核注射）Ph1 試驗（NCT07617012）登錄狀態轉為「收案中」</b>，單一站點北京天壇醫院，實際起始日 2026-06-03，<b>估計收案僅 6 人</b>，主要指標為投藥後 28 天內達 3 級以上且判定與試驗藥物相關之不良事件（安全性為主，非療效設計）。",
+    "note": "→ ⚠️ n 僅 6 人、單一站點、早期安全性試驗，公開登錄無任何結果；CT.gov 現列主辦方所在地為上海，與本站先前記載之蘇州不一致，公開資訊有限無法進一步核實。",
+    "links": [
+      {
+        "label": "試驗登錄 ↗ NCT07617012",
+        "url": "https://clinicaltrials.gov/study/NCT07617012"
+      }
+    ],
+    "en": {
+      "tag": "Trial status change · recruitment started",
+      "body": "<b>A daily scan found that XellSmart's cell-replacement therapy XS411CN (dopaminergic neural progenitor cells, delivered by stereotactic intracerebral bilateral-putamen injection) Phase 1 trial (NCT07617012) registration has changed to \"Recruiting\"</b>, at a single site (Beijing Tiantan Hospital), with an actual start date of 2026-06-03 and <b>estimated enrollment of only 6</b>; the primary outcome is Grade-3-or-higher adverse events judged drug-related within 28 days of dosing (a safety-only design, not efficacy).",
+      "note": "→ ⚠️ n is only 6, single site, an early safety trial with no results posted; the CT.gov registration now lists the sponsor's location as Shanghai, inconsistent with this site's prior record of Suzhou, and public information is limited for further verification.",
+      "links": [
+        {
+          "label": "Trial registration ↗ NCT07617012",
+          "url": "https://clinicaltrials.gov/study/NCT07617012"
+        }
+      ]
+    }
+  },
+  {
     "id": "foralumab-early-clinical-2026-11",
     "date": "2026-11-30",
     "dateDisplay": "2026/11/30",
@@ -125,32 +151,6 @@
         {
           "label": "Registry ↗ NCT07465198",
           "url": "https://clinicaltrials.gov/study/NCT07465198"
-        }
-      ]
-    }
-  },
-  {
-    "id": "ono2808-ph2-formal-results-2026-10",
-    "date": "2026-10-06",
-    "dateDisplay": "2026/10/06",
-    "level": "info",
-    "tag": "試驗結果登錄 · 安全性揭露",
-    "body": "<b>小野藥品 ONO-2808 之 Ph2 試驗（NCT05923866）正式結果登錄上線 CT.gov</b>（hasResults=true，登錄日 2026/10/06）。登錄內容<b>僅含安全性與藥動學指標</b>：24 週核心部分完成率隨劑量遞減（安慰劑 19/23、低劑量 18/23、中劑量 17/23、高劑量 16/23 完成），期間<b>共 2 例死亡（中劑量組 1 例、高劑量組 1 例），經試驗研究者評估均與試驗藥物無關</b>；嚴重不良事件（TESAE）例數安慰劑 6、各劑量組 4，其中與藥物相關者僅安慰劑與低劑量各 1 例。此前已收錄之 mUMSARS 療效數據（MSA-P 次族群正面訊號）<b>僅來自公司期中分析與研討會發表，CT.gov 尚未正式登錄療效結果</b>。",
-    "note": "→ 安全性數字與公司先前揭露之 TEAE 比率一致，未見新增警訊；新曝露之死亡例數為 MSA 晚期病人族群試驗常見之背景死亡率範疇，且均經判定與藥物無關，公司與 Deciphera 之樞紐 Ph3（NCT07825402）規劃未見變動。⚠️ <b>劑量依存之脫落率上升（安慰劑 4/23 未完成 → 高劑量 7/23）可能反映耐受性隨劑量下降，公開登錄未附具體原因，不臆測。</b>",
-    "links": [
-      {
-        "label": "CT.gov 正式結果 ↗ NCT05923866",
-        "url": "https://clinicaltrials.gov/study/NCT05923866?tab=results"
-      }
-    ],
-    "en": {
-      "tag": "Trial results posted · safety disclosure",
-      "body": "<b>Formal results for Ono Pharmaceutical's Phase 2 ONO-2808 trial (NCT05923866) were posted to CT.gov</b> (hasResults=true, posted 2026/10/06). The posting <b>covers only safety and pharmacokinetic measures</b>: 24-week core-part completion declined with dose (19/23 placebo, 18/23 low, 17/23 medium, 16/23 high dose completed), with <b>2 deaths during the period (1 on medium dose, 1 on high dose), both assessed by investigators as unrelated to study drug</b>; serious adverse events (TESAEs) numbered 6 on placebo and 4 in each dose arm, with drug-related TESAEs limited to 1 each on placebo and low dose. The previously recorded mUMSARS efficacy data (a positive signal in the MSA-P subgroup) <b>still come only from the company's interim analysis and conference presentation; CT.gov has not yet posted formal efficacy results</b>.",
-      "note": "→ The safety figures are consistent with the TEAE rates the company previously disclosed, with no new red flags; the newly disclosed deaths fall within the background mortality expected in a late-stage MSA trial population and were judged unrelated to drug, and there is no sign of any change to the company's and Deciphera's plans for the pivotal Phase 3 (NCT07825402). ⚠️ <b>The dose-dependent rise in discontinuation (4/23 not completed on placebo versus 7/23 on high dose) may reflect declining tolerability at higher doses, but the public registration gives no specific reason, and none is speculated here.</b>",
-      "links": [
-        {
-          "label": "Formal CT.gov results ↗ NCT05923866",
-          "url": "https://clinicaltrials.gov/study/NCT05923866?tab=results"
         }
       ]
     }

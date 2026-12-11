@@ -610,22 +610,22 @@
   {
     "id": "xs411cn",
     "category": "cell",
-    "company": "星奕昂／XellSmart Bio-Pharmaceutical（蘇州）",
+    "company": "星奕昂／XellSmart Therapeutics（上海）",
     "drug": "XS411CN 多巴胺神經前驅細胞",
     "mechanism": "多巴胺神經前驅細胞移植（細胞替代）",
     "phase": "Ph1（NCT07617012）",
-    "status": "尚未開始收案",
+    "status": "<b>每日掃描更新（2026/12/11）：狀態轉為收案中</b>（單一站點北京天壇醫院；實際起始 2026-06-03；估計收案僅6人；估計主要完成日2027-06-30）。⚠️ CT.gov登錄現列主辦方所在地為上海，與本站先前記載之蘇州不一致，公開資訊有限無法進一步核實，僅依登錄現狀更新。",
     "highlight": true,
     "relevance": "細胞治療新進者（中國）",
-    "note": "→ 針對帕金森型 MSA（MSA-P）的細胞治療 Ph1，登錄於 ClinicalTrials.gov、預計主要完成 2026/08。與 MSC 的「旁分泌保護」不同，屬**細胞替代**路線。尚無任何臨床數據。",
+    "note": "→ 針對帕金森型 MSA（MSA-P）的細胞治療 Ph1，登錄於 ClinicalTrials.gov，立體定位腦內雙側殼核注射，主要指標為投藥後28天內達3級以上且判定與藥物相關之不良事件（安全性為主，非療效設計）。與 MSC 的「旁分泌保護」不同，屬**細胞替代**路線。⚠️ n僅6人、單一站點，目前無任何臨床數據。",
     "en": {
-      "company": "XellSmart Bio-Pharmaceutical (Suzhou)",
+      "company": "XellSmart Therapeutics (Shanghai)",
       "drug": "XS411CN dopaminergic neural progenitor cells",
       "mechanism": "Dopaminergic neural progenitor cell transplantation (cell replacement)",
       "phase": "Ph1 (NCT07617012)",
-      "status": "Not yet recruiting",
+      "status": "<b>Daily-scan update (2026/12/11): status changed to Recruiting</b> (single site, Beijing Tiantan Hospital; actual start 2026-06-03; estimated enrollment only 6; estimated primary completion 2027-06-30). ⚠️ The CT.gov registration now lists the sponsor's location as Shanghai, inconsistent with this site's prior record of Suzhou; public information is limited and this could not be further verified, so the status is updated as registered.",
       "relevance": "New cell-therapy entrant (China)",
-      "note": "A Phase 1 cell therapy in parkinsonian-type MSA (MSA-P), registered on ClinicalTrials.gov with primary completion estimated 2026/08. Unlike the paracrine protection of MSC, this is a **cell replacement** approach. No clinical data yet."
+      "note": "A Phase 1 cell therapy in parkinsonian-type MSA (MSA-P), registered on ClinicalTrials.gov, delivered by stereotactic intracerebral (bilateral putamen) injection, with the primary outcome being Grade-3-or-higher drug-related adverse events within 28 days of dosing (a safety-only design, not efficacy). Unlike the paracrine protection of MSC, this is a **cell replacement** approach. ⚠️ n is only 6, single site, and no clinical data exist yet."
     },
     "sources": [
       {

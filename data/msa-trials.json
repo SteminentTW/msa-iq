@@ -272,7 +272,7 @@
     "drug": "ATH434 延伸試驗（ATH434-203）",
     "mechanism": "口服小分子鐵調節劑",
     "phase": "Ph2 開放標籤延伸",
-    "status": "尚未收案（2026/07 登錄；僅提供已完成 ATH434-201 之法國病人續用，收案上限 5 人、不新招募；75 mg 每日兩次隨餐口服，初期 12 個月，主要指標為安全性／耐受性；站點：土魯斯、波爾多、馬賽、巴黎）",
+    "status": "<b>每日掃描更新（2026/12/11）：狀態轉為「Active, not recruiting」</b>（登錄最後更新 2026-12-09）。實際起始日 2026-10-01，<b>估計收案上限由5人上調為7人</b>，估計主要完成日 2029-07。登錄目前列出站點為波爾多、巴黎兩站；先前（2026/07登錄）另列之土魯斯、馬賽站本次查核未見列出，登錄未附說明，⚠️ 不臆測是否已退出收案。僅提供已完成 ATH434-201 之法國病人續用，75 mg 每日兩次隨餐口服，初期12個月，主要指標仍為安全性／耐受性相關指標，無療效指標。",
     "sponsor": "Alterity Therapeutics",
     "cell": false,
     "primary": "2029-07",
@@ -281,7 +281,7 @@
       "drug": "ATH434 extension study (ATH434-203)",
       "mechanism": "Oral small-molecule iron modulator",
       "phase": "Ph2 open-label extension",
-      "status": "Not yet recruiting (registered 2026/07; provides continued access only for French patients who completed ATH434-201, capped at 5 participants with no new recruitment; 75 mg twice daily orally with food for an initial 12 months, primary endpoints are safety and tolerability; sites in Toulouse, Bordeaux, Marseille and Paris)",
+      "status": "<b>Daily-scan update (2026/12/11): status changed to \"Active, not recruiting\"</b> (registration last updated 2026-12-09). Actual start date is 2026-10-01; <b>estimated enrollment cap was raised from 5 to 7</b>; estimated primary completion is 2029-07. The registration now lists only two sites, Bordeaux and Paris; the Toulouse and Marseille sites listed at the July 2026 registration no longer appear, with no explanation given, and ⚠️ this site does not speculate on whether they withdrew from the study. Still open only to French patients who completed ATH434-201, 75 mg twice daily orally with food for an initial 12 months, with safety/tolerability-only primary endpoints.",
       "sponsor": "Alterity Therapeutics"
     }
   },
@@ -395,17 +395,17 @@
     "drug": "XS411CN 多巴胺神經前驅細胞",
     "mechanism": "細胞替代（MSA-P）",
     "phase": "Ph1",
-    "status": "尚未開始收案",
-    "sponsor": "XellSmart（蘇州）",
+    "status": "<b>每日掃描更新（2026/12/11）：狀態轉為收案中</b>（登錄最後更新即本次掃描當日）。登錄主辦方標示為 XellSmart Therapeutics（上海），單一站點（北京天壇醫院），起始日 2026-06-03，<b>估計收案僅 6 人</b>，立體定位腦內（雙側殼核）注射，主要指標為投藥後28天內達3級以上且判定與試驗藥物相關之不良事件。估計主要完成日 2027-06-30。⚠️ 目前無任何結果公開讀出。",
+    "sponsor": "XellSmart（上海）",
     "cell": true,
-    "primary": "2026-08-30",
+    "primary": "2027-06-30",
     "url": "https://clinicaltrials.gov/study/NCT07617012",
     "en": {
       "drug": "XS411CN dopaminergic neural progenitor cells",
       "mechanism": "Cell replacement (MSA-P)",
       "phase": "Ph1",
-      "status": "Not yet recruiting",
-      "sponsor": "XellSmart (Suzhou)"
+      "status": "<b>Daily-scan update (2026/12/11): status changed to Recruiting</b> (registration last updated on this scan date). The registration lists the sponsor as XellSmart Therapeutics (Shanghai), a single site (Beijing Tiantan Hospital), an actual start date of 2026-06-03, and <b>estimated enrollment of only 6</b>; the intervention is stereotactic intracerebral (bilateral putamen) injection, with the primary outcome being Grade-3-or-higher adverse events judged drug-related within 28 days of dosing. Estimated primary completion is 2027-06-30. ⚠️ No results are posted yet.",
+      "sponsor": "XellSmart (Shanghai)"
     }
   },
   {
