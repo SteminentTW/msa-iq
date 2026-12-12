@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-12",
+    "dateDisplay": "2026/12/12",
+    "tag": "每日掃描",
+    "level": "info",
+    "body": "上次真正發布為2026-12-11，缺口0天，屬正常每日掃描，無需補跑。<b>ClinicalTrials.gov</b>廣掃（query.cond=multiple+system+atrophy，filter.overallStatus=RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING，sort=LastUpdatePostDate:desc，pageSize=40）：命中40筆，近7天內（12/05–12/12）更新者僅NCT07617012、NCT07729852（均為昨日已記錄之狀態變更，本次核對現況與昨日記錄一致，無需再改）及NCT06098612、NCT07640555、NCT07518810（均已收錄於既有試驗清單，無新資訊）；其餘近期更新命中皆為「atrophy」字面誤命中之無關疾病（SMA、DMD、FSHD等）或純觀察/登錄型研究，依既有排除準則判定不收錄。<b>本次CT.gov無新增試驗或狀態變更</b>。<b>PubMed</b>（\"multiple system atrophy\"[Title]，近7天reldate=7）命中4篇：pubmed:43162434、43162232、43157110、43152962，<b>均已於前幾日收錄</b>，無新增文獻。<b>公司/產業新聞</b>WebSearch（Alterity ATH434、Lundbeck amlenetug、Ono ONO-2808、Teva emrusolmin、Tiziana foralumab、Ionis ION464、Mayo MSC）：查得內容均為既有已收錄事實或早於7天窗口之舊聞（Alterity FDA Fast Track、Lundbeck MASCOT收案完成、Teva TOPAS-MSA無效性分析停止等均已收錄），<b>無近7天內新增可查證進展</b>。<b>低頻維護排程判斷</b>：msa-events.json週檢上次於2026-12-10執行、週期（7天）未到，本次判斷略過；msa-assessments.json／msa-naturalhistory.json／msa-preclinical.json為慢速參考知識庫，本次掃描未發現新驗證/新自然史/新前臨床論文，不予變更。versions.json本次評估為例行每日更新內容，未達需另立版本紀錄之規模，不予變更。所有來源本次均正常回應，無工具或網路異常。",
+    "link": {"tab": "si", "anchor": "trialradar"},
+    "en": {
+      "tag": "Daily scan",
+      "body": "Last genuine publish was 2026-12-11, a 0-day gap, normal daily cadence, no backfill needed. <b>ClinicalTrials.gov</b> broad sweep (query.cond=multiple+system+atrophy, filter.overallStatus=RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING, sort=LastUpdatePostDate:desc, pageSize=40): 40 hits; records updated in the last 7 days (12/05-12/12) were only NCT07617012 and NCT07729852 (both status changes already filed yesterday, re-checked and unchanged from yesterday's record) plus NCT06098612, NCT07640555 and NCT07518810 (all already on file, no new information). All other recently-updated hits were either literal \"atrophy\" false matches for unrelated diseases (SMA, DMD, FSHD, etc.) or purely observational/registry studies, excluded per the existing criteria. <b>No new trials or status changes this cycle.</b> <b>PubMed</b> (\"multiple system atrophy\"[Title], last 7 days, reldate=7): 4 hits, pubmed:43162434, 43162232, 43157110 and 43152962, <b>all already filed in prior days</b> — no new literature. A <b>company/industry news</b> WebSearch (Alterity ATH434, Lundbeck amlenetug, Ono ONO-2808, Teva emrusolmin, Tiziana foralumab, Ionis ION464, Mayo MSC) found only facts already on file or news predating the 7-day window (Alterity's FDA Fast Track, Lundbeck's MASCOT enrollment completion, Teva's TOPAS-MSA futility stop, etc. are all already recorded); <b>no new verifiable development within the past 7 days</b>. <b>Low-frequency maintenance scheduling call</b>: the msa-events.json weekly check last ran 2026-12-10 and its 7-day cycle is not yet due, skipped this cycle; msa-assessments.json/msa-naturalhistory.json/msa-preclinical.json are slow-reference knowledge bases and no newly validated scale/natural-history/preclinical paper was found this scan, so left unchanged. versions.json was assessed as routine daily content not rising to the level of a separate version entry, and left unchanged. All sources responded normally this cycle, with no tool or network anomalies."
+    }
+  },
+  {
     "date": "2026-12-11",
     "dateDisplay": "2026/12/11",
     "tag": "每日掃描 · 試驗狀態更新",
