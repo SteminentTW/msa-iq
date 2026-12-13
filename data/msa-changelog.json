@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-13",
+    "dateDisplay": "2026/12/13",
+    "tag": "每日掃描",
+    "level": "info",
+    "body": "上次真正發布為2026-12-12，缺口0天，屬正常每日掃描，無需補跑。<b>ClinicalTrials.gov</b>廣掃（query.cond=multiple+system+atrophy，filter.overallStatus=RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING，sort=LastUpdatePostDate:desc，pageSize=40）：命中40筆，近7天內有更新者（NCT07617012 XellSmart XS411CN細胞療法、NCT07729852 ATH434-203延伸試驗、NCT06098612 [11C]SY08 PET造影劑等）均為既有登錄且狀態與本站現有記錄一致，<b>無新增試驗、無狀態變更</b>。<b>PubMed</b>「multiple system atrophy」[Title]近7天查得4篇（PMID 43162434、43162232、43157110、43152962），<b>均已於先前收錄</b>。<b>公司/產業新聞</b>WebSearch（Alterity ATH434、Lundbeck amlenetug、Ono ONO-2808、Teva emrusolmin、Tiziana foralumab）：查得之事實均為既有已收錄內容（Teva 2026/11/02終止TOPAS-MSA試驗、Tiziana 2026/11/30公布3名可評估受試者UMSARS早期資料、Lundbeck MASCOT Ph3已完成最後病人隨機分派等，均已在檔），<b>無近7天內新增可查證進展</b>。events.json週檢上次2026-12-10、未滿7天，本次略過。所有來源本次均正常回應，無工具或網路異常；本日無新增內容，meta.json仍按例更新lastScan。<b>發布管道備註</b>：本次雲端session之推送分支限定為非main之審核分支（claude/eager-ramanujan-c6qegd），與先前多次routine直接操作main之慣例不同；本次commit已推送至該分支但<b>未併入main</b>，故本次更新預期暫不會反映於公開網站，待分支併入main後才會上線。",
+    "link": null,
+    "en": {
+      "tag": "Daily scan",
+      "body": "Last genuine publish was 2026-12-12, a 0-day gap, a normal daily scan with no backfill needed. A <b>ClinicalTrials.gov</b> broad sweep (query.cond=multiple+system+atrophy, filter.overallStatus=RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING, sort=LastUpdatePostDate:desc, pageSize=40) returned 40 hits; the items updated within the last 7 days (NCT07617012 XellSmart's XS411CN cell therapy, NCT07729852 the ATH434-203 extension study, NCT06098612 the [11C]SY08 PET tracer, etc.) were all already on file with status matching this site's current records — <b>no new trials, no status changes</b>. A <b>PubMed</b> \"multiple system atrophy\"[Title] search over the last 7 days returned 4 hits (PMID 43162434, 43162232, 43157110, 43152962), <b>all already on file</b>. A <b>company/industry news</b> WebSearch (Alterity ATH434, Lundbeck amlenetug, Ono ONO-2808, Teva emrusolmin, Tiziana foralumab) found only facts already on file (Teva's 2026-11-02 halt of TOPAS-MSA, Tiziana's 2026-11-30 early UMSARS data from 3 evaluable participants, Lundbeck's MASCOT Phase 3 completing last-patient randomization, etc. were all already filed); <b>no new verifiable progress within the last 7 days</b>. The events.json weekly review last ran 2026-12-10 (under 7 days, skipped this cycle). All sources responded normally with no tool or network anomalies; no new content today, meta.json's lastScan was updated as usual. <b>Publishing-pipeline note</b>: this cloud session's push is restricted to a non-main review branch (claude/eager-ramanujan-c6qegd), unlike the direct-to-main practice of several prior routine runs; today's commit was pushed to that branch but <b>has not been merged into main</b>, so this update is expected not to appear on the public site until the branch is merged.",
+      "linkLabel": "See Changelog"
+    }
+  },
+  {
     "date": "2026-12-12",
     "dateDisplay": "2026/12/12",
     "tag": "每日掃描",
