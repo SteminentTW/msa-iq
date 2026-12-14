@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43162232",
+    "date": "2026-12-10",
+    "dateDisplay": "2026/12/10",
+    "title": "Reply: Separating BIN1 repeat expansion from BIN1 aggregation in multiple system atrophy.",
+    "journal": "Brain 2026/12/10（線上優先出版，原作者回覆）doi:10.1093/brain/awag437 · Kume K、Kurashige T、Kawakami H",
+    "tag": "讀者投書回覆 · BIN1致病機轉 · 學術討論",
+    "highlight": false,
+    "note": "→ 本站已收錄之讀者投書（pubmed:43162434，質疑應將BIN1重複擴增與BIN1蛋白聚集視為可分離現象）之原作者同日回覆。⚠️ <b>為Letter to the Editor形式、未附摘要，全文需訂閱方可閱覽</b>，公開管道查無具體論點與數據，本站僅記錄此學術書信往來之存在與主題，<b>無法核實</b>雙方具體論證內容，不代為轉述或評斷。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162232/",
+    "urlLabel": "論文 ↗ PubMed 43162232",
+    "en": {
+      "tag": "Letter reply · BIN1 pathogenesis · academic discussion",
+      "journal": "Brain 2026/12/10 (online ahead of print, authors' reply), doi:10.1093/brain/awag437 · Kume K, Kurashige T, Kawakami H",
+      "note": "→ The original authors' same-day reply to the letter to the editor already tracked on this site (pubmed:43162434, which argued that BIN1 repeat expansion and BIN1 protein aggregation should be treated as separable phenomena). ⚠️ <b>This is a Letter to the Editor with no abstract, and the full text requires a subscription</b>; no specific arguments or data are available through public channels, so this site records only the existence and subject of this scientific exchange and <b>cannot verify</b> either side's substantive claims.",
+      "urlLabel": "Paper ↗ PubMed 43162232"
+    }
+  },
+  {
     "id": "pubmed:43162434",
     "date": "2026-12-10",
     "dateDisplay": "2026/12/10",
