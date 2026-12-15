@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-15",
+    "dateDisplay": "2026/12/15",
+    "tag": "每日掃描",
+    "level": "info",
+    "body": "上次真正發布為2026-12-14，缺口0天，屬正常每日掃描，無需補跑。<b>ClinicalTrials.gov</b>廣掃（query.cond=multiple+system+atrophy，filter.overallStatus=RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING，sort=LastUpdatePostDate:desc，pageSize=40）：命中40筆，近7天內（12/08–12/15）有更新者計7筆，其中NCT07221669（Biogen Salanersen）、NCT06667453（PepGen肌強直性肌失養症）、NCT07973342／NCT07798609（均FSHD）、NCT07446907（肥胖/肌少症）經逐筆核對適應症後確認為「atrophy」字面誤命中，非MSA；NCT07617012、NCT06098612、NCT07729852均為既有登錄且狀態與本站紀錄一致，<b>無新增試驗、無狀態變更</b>。<b>PubMed</b>「multiple system atrophy」[Title]近7天查得4篇（PMID 43162434、43162232、43157110、43152962），<b>均已於先前收錄</b>，無新增文獻。<b>公司/產業新聞</b>WebSearch（Alterity ATH434、Lundbeck amlenetug、Ono ONO-2808、Teva emrusolmin、Tiziana foralumab）查得之事實均為既有已收錄內容（Teva 2026/11/02 TOPAS-MSA因期中無效性分析終止、Tiziana 2026/11/30 開放標籤3人早期UMSARS趨緩數據、Alterity Ph3設計與操作性準備中、Lundbeck MASCOT Ph3已完成隨機分派、Ono Ph2/Ph3現況），<b>無近7天內新增可查證進展</b>。低頻維護排程：events.json週檢上次2026-12-10、未滿7天，本次略過；patents/exclusivity為SCA-IQ專屬維護項目，本站無對應檔案。所有來源本次均正常回應，無工具或網路異常。",
+    "link": null,
+    "en": {
+      "tag": "Daily scan",
+      "body": "Last genuine publish was 2026-12-14, a 0-day gap, so this is a normal daily scan with no backfill needed. A <b>ClinicalTrials.gov</b> broad sweep (query.cond=multiple+system+atrophy, filter.overallStatus=RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING, sort=LastUpdatePostDate:desc, pageSize=40) returned 40 hits; 7 were updated within the last 7 days (12/08-12/15). NCT07221669 (Biogen Salanersen), NCT06667453 (PepGen myotonic dystrophy), NCT07973342/NCT07798609 (both FSHD) and NCT07446907 (obesity/sarcopenia) were confirmed, after checking each condition, to be literal \"atrophy\" keyword mismatches, not MSA; NCT07617012, NCT06098612 and NCT07729852 are already on file with status matching this site's records — <b>no new trials, no status changes</b>. A <b>PubMed</b> \"multiple system atrophy\"[Title] search over the last 7 days returned 4 hits (PMID 43162434, 43162232, 43157110, 43152962), <b>all already on file</b> — no new literature. A <b>company/industry news</b> WebSearch (Alterity ATH434, Lundbeck amlenetug, Ono ONO-2808, Teva emrusolmin, Tiziana foralumab) found only facts already on file (Teva's 2026-11-02 TOPAS-MSA termination on a futility analysis, Tiziana's 2026-11-30 open-label 3-patient early UMSARS-slowing data, Alterity's Phase 3 design and operational preparations, Lundbeck's MASCOT Phase 3 completed randomization, and Ono's Phase 2/3 status) — <b>no new verifiable progress within the last 7 days</b>. Low-frequency maintenance: the events.json weekly review last ran 2026-12-10 (under 7 days, skipped this cycle); patents/exclusivity tracking is an SCA-IQ-only maintenance item with no corresponding file on this site. All sources responded normally with no tool or network anomalies.",
+      "linkLabel": "See Changelog"
+    }
+  },
+  {
     "date": "2026-12-14",
     "dateDisplay": "2026/12/14",
     "tag": "每日掃描 · 新增文獻",
