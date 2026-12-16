@@ -1,5 +1,23 @@
 [
   {
+    "nct": "NCT06920134",
+    "drug": "ARC-IM 投試系統（硬脊膜外電刺激裝置）",
+    "mechanism": "植入式硬脊膜外脊髓電刺激（胸椎下段植入電極＋腹部植入神經刺激器），用於支持姿態性低血壓之血液動力調節（非藥物、裝置型介入）",
+    "phase": "Ph無分期（可行性／安全性，單臂，n=5）",
+    "status": "<b>主動掃描新發現（此前未在本平台登錄）</b>。登錄 2025/04/09 首次上線、2025/07/03 實際啟動，<b>登錄最後更新 2026-12-16（例行性驗證，非新進展）</b>。由瑞士洛桑聯邦理工學院（EPFL）與洛桑大學醫院（CHUV）發起，主要收案對象為典型與非典型帕金森氏症之姿態性低血壓病人，<b>多系統萎縮症（MSA-P亞型）為納入條件之一，非唯一適應症</b>，估計總收案僅5人，單一瑞士站點（CHUV, Lausanne）。主要完成日估2031/05，時程甚長。⚠️ 因收案規模小、以帕金森氏症為主要框架、MSA僅佔一部分，暫不升級為獨立競品項目，僅收錄於試驗雷達供後續追蹤。",
+    "sponsor": "Ecole Polytechnique Fédérale de Lausanne（EPFL）／CHUV",
+    "cell": false,
+    "primary": "2031-05",
+    "url": "https://clinicaltrials.gov/study/NCT06920134",
+    "en": {
+      "drug": "ARC-IM Investigational System (epidural electrical stimulation device)",
+      "mechanism": "Implantable epidural spinal cord stimulation (a stimulation lead implanted at the low thoracic spine plus an abdominal neurostimulator) to support hemodynamic management of orthostatic hypotension (a non-drug, device-based intervention)",
+      "phase": "Unphased (feasibility/safety, single-arm, n=5)",
+      "status": "<b>Found via active discovery (not previously recorded on this platform)</b>. First posted 2025/04/09, actually started 2025/07/03; <b>the registration's last-update timestamp of 2026-12-16 reflects a routine re-verification, not a new development</b>. Sponsored by Switzerland's EPFL and Lausanne University Hospital (CHUV), the study's primary population is orthostatic hypotension in typical and atypical Parkinson's disease; <b>multiple system atrophy (MSA-P subtype) is one eligible condition among others, not the sole indication</b>, with an estimated total enrollment of only 5 at a single Swiss site (CHUV, Lausanne). Estimated primary completion is 2031/05, a long horizon. ⚠️ Given the small enrollment, the Parkinson's-centred framing, and MSA being only a partial focus, this is not elevated to a standalone competitor entry for now — it is logged here in the trial radar for ongoing tracking only.",
+      "sponsor": "Ecole Polytechnique Fédérale de Lausanne (EPFL) / CHUV"
+    }
+  },
+  {
     "nct": "NCT05698017",
     "drug": "hOMSC300（異體口腔黏膜幹細胞）",
     "mechanism": "異體人類口腔黏膜幹細胞鞘內單次注射（細胞治療）",

@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43190790",
+    "date": "2026-12-15",
+    "dateDisplay": "2026/12/15",
+    "title": "Longitudinal FDG-PET reveals metabolic patterns that only partly align with clinical subtypes in multiple system atrophy.",
+    "journal": "European Journal of Nuclear Medicine and Molecular Imaging 2026/12/15 · Caminiti SP、de Natale ER、Malito R 等（University of Exeter Medical School／University of Pavia）",
+    "tag": "影像生物標記 · FDG-PET · 疾病異質性",
+    "highlight": false,
+    "note": "→ 以 [18F]FDG PET 追蹤18名MSA病人（13人有1年追蹤影像），發現個人層級之代謝低下熱點聚類模式，與臨床MSA-P/MSA-C分型僅部分一致，顯示現行分型未能完全捕捉疾病生物異質性；熱點聚類與縱向臨床惡化及腦網絡失聯具相關性。通訊作者所屬機構之一列有Biogen員工掛名，惟本篇屬學術影像標記研究，非特定藥物試驗讀出。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190790/",
+    "urlLabel": "論文 ↗ PubMed 43190790",
+    "en": {
+      "tag": "Imaging biomarker · FDG-PET · disease heterogeneity",
+      "journal": "European Journal of Nuclear Medicine and Molecular Imaging, 2026/12/15 · Caminiti SP, de Natale ER, Malito R, et al. (University of Exeter Medical School / University of Pavia)",
+      "note": "→ Longitudinal [18F]FDG PET in 18 MSA patients (13 with 1-year follow-up imaging) found individual-level hypometabolism-epicenter clustering patterns that only partly align with the clinical MSA-P/MSA-C classification, suggesting current phenotyping does not fully capture the disease's biological heterogeneity; epicenter clustering correlated with longitudinal clinical worsening and network disruption. One co-author affiliation lists a Biogen employee, but this is an academic imaging-biomarker study, not a readout tied to a specific drug trial.",
+      "urlLabel": "Paper ↗ PubMed 43190790"
+    }
+  },
+  {
     "id": "pubmed:43162232",
     "date": "2026-12-10",
     "dateDisplay": "2026/12/10",
