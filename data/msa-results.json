@@ -122,6 +122,36 @@
     }
   },
   {
+    "id": "ath434-aan2026-musyca",
+    "date": "2026-04-20",
+    "dateDisplay": "2026/04（AAN年會，本站2026/12主動發現）",
+    "competitor": "Alterity Therapeutics",
+    "drug": "ATH434",
+    "trial": "ATH434-201 · Ph2（早期 MSA，隨機雙盲安慰劑對照，NCT05109091）",
+    "sourceType": "研討會摘要",
+    "level": "pos",
+    "readout": "<b>本站主動發現，先前未收錄</b>——摘要本身為 2026/04/18–22 美國神經學會（AAN）年會（芝加哥）已發表內容，非近期新事件，經本次掃描搜尋補入。摘要標題為「ATH434 Demonstrates Disease-Modifying Signal in Multiple System Atrophy Using the MuSyCA Composite Scale」（DOI 10.1212/WNL.0000000000217923），作者含 Vanderbilt大學醫學中心一名學者（Daniel Claassen）與 Alterity Therapeutics 四名員工（Wong、Bradbury、Lucas、Stamler）。分析族群與本站已收錄之 2025/01 頂線資料<b>為同一試驗同一族群（n=71：安慰劑22、50mg 25、75mg 24）</b>，惟改用<b>MuSyCA複合量表（0–44分）</b>作為本次分析指標，非原主要終點modified UMSARS Part I。結果：第26週50mg組變化−2.2分、75mg組−2.7分，均未達統計顯著（p=0.166／0.099）；<b>第52週僅50mg組達統計顯著</b>——安慰劑組惡化+10.0分、50mg組+5.7分，治療效果−4.0分（p=0.0335，摘要稱相當於41%功能惡化減少）；75mg組第52週治療效果−1.9分，<b>未達顯著（p=0.322）</b>。摘要括號內數值未定義單位性質（推測為標準誤），公開管道無法進一步核實。",
+    "implication": "→ 與本站已收錄之同試驗2025/01頂線（modified UMSARS Part I，48%）及2026/10 MDS大會NfL共變項調整分析（52%）相比，本次為第三種不同終點／分析角度對同一小樣本試驗（n=71）之再呈現，<b>並非獨立新試驗或新病人世代</b>；僅50mg劑量於第52週達統計顯著、75mg兩個時間點均未達顯著，<b>劑量-反應關係不一致</b>。摘要作者5人中4人為Alterity員工，公開摘要內容本身未見利益衝突揭露欄位；摘要所稱「MuSyCA較傳統量表更敏感」之結論，<b>摘要內未附任何與modified UMSARS之直接比較數據</b>，本站不代為背書此一論述。",
+    "links": [
+      {
+        "label": "會議摘要 ↗ AAN 2026（index.mirasmart.com）",
+        "url": "https://index.mirasmart.com/AAN2026/PDFfiles/AAN2026-006201.html"
+      }
+    ],
+    "en": {
+      "trial": "ATH434-201 · Ph2 (early MSA, randomised double-blind placebo-controlled, NCT05109091)",
+      "sourceType": "Conference abstract",
+      "readout": "<b>Surfaced by this site's active discovery; not previously recorded</b> — the abstract itself was presented at the American Academy of Neurology (AAN) Annual Meeting in Chicago, 2026/04/18–22, not a recent event; it was found and added during this scan. Titled \"ATH434 Demonstrates Disease-Modifying Signal in Multiple System Atrophy Using the MuSyCA Composite Scale\" (DOI 10.1212/WNL.0000000000217923), authored by one academic (Daniel Claassen, Vanderbilt University Medical Center) and four Alterity Therapeutics employees (Wong, Bradbury, Lucas, Stamler). The analysis population is <b>the same trial and same cohort</b> as the 2025/01 topline already on file (n=71: placebo 22, 50 mg 25, 75 mg 24), but uses the <b>MuSyCA composite scale (range 0–44)</b> as the outcome measure here, rather than the original primary endpoint, modified UMSARS Part I. Results: at week 26, change was −2.2 on 50 mg and −2.7 on 75 mg, neither reaching significance (p=0.166/0.099); <b>at week 52 only the 50 mg arm reached significance</b> — placebo worsened by +10.0, 50 mg by +5.7, a treatment effect of −4.0 (p=0.0335, described in the abstract as a 41% reduction in functional decline); the 75 mg week-52 treatment effect was −1.9, <b>not significant (p=0.322)</b>. The abstract's parenthetical figures are undefined as to units (presumably standard errors) and cannot be further verified from public sources.",
+      "implication": "→ Compared with the same trial's already-filed 2025/01 topline (modified UMSARS Part I, 48%) and the 2026/10 MDS-congress NfL-covariate-adjusted analysis (52%), this is a third distinct endpoint/analytical lens applied to the same small trial (n=71), <b>not an independent new study or new patient cohort</b>. Only the 50 mg dose reached significance at week 52, while 75 mg was non-significant at both timepoints — an <b>inconsistent dose-response pattern</b>. Four of the abstract's five authors are Alterity employees, and the abstract text as published carries no visible conflict-of-interest disclosure field; its claim that \"MuSyCA shows superior sensitivity versus traditional measures\" is <b>not accompanied by any direct comparative data against modified UMSARS</b> in the abstract, and this site does not endorse that claim.",
+      "links": [
+        {
+          "label": "Conference abstract ↗ AAN 2026 (index.mirasmart.com)",
+          "url": "https://index.mirasmart.com/AAN2026/PDFfiles/AAN2026-006201.html"
+        }
+      ]
+    }
+  },
+  {
     "id": "ath434-201-2025",
     "date": "2025-01-30",
     "dateDisplay": "2025/01（頂線）· 2025/09–10（研討會）",
