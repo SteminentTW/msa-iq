@@ -1,5 +1,41 @@
 [
   {
+    "id": "pubmed:43197345",
+    "date": "2026-12-16",
+    "dateDisplay": "2026/12/16",
+    "title": "Impaired dynamic cerebral autoregulation: a potential mechanism between orthostatic hypotension and orthostatic cerebral hypoperfusion in multiple system atrophy.",
+    "journal": "Clinical Autonomic Research 2026/12/16（線上優先出版）doi:10.1007/s10286-026-01260-x · Chen Y、Chen H、Zhou F 等（北京首都醫科大學附屬宣武醫院）",
+    "tag": "自然史／機轉 · 姿勢性低血壓",
+    "note": "→ 回溯性分析237名MSA病人與85名健康對照，44.3%診斷有姿勢性低血壓（OH）；OH病人動態腦血流自我調節（dCA）顯著受損，且dCA受損程度與站姿時腦血流下降幅度相關，提示dCA受損可能是OH與腦灌流不足之間的機轉連結。屬機轉研究，非治療性介入。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197345/",
+    "urlLabel": "論文 ↗ PubMed 43197345",
+    "en": {
+      "tag": "Natural history / mechanism · Orthostatic hypotension",
+      "journal": "Clinical Autonomic Research 2026/12/16 (online ahead of print), doi:10.1007/s10286-026-01260-x · Chen Y, Chen H, Zhou F, et al. (Xuanwu Hospital, Capital Medical University, Beijing)",
+      "note": "→ A retrospective analysis of 237 MSA patients and 85 healthy controls found orthostatic hypotension (OH) in 44.3%; OH patients showed significantly impaired dynamic cerebral autoregulation (dCA), and the degree of dCA impairment correlated with the extent of standing cerebral blood flow decline, suggesting impaired dCA may be a mechanistic link between OH and cerebral hypoperfusion. A mechanistic study, not a therapeutic intervention.",
+      "urlLabel": "Paper ↗ PubMed 43197345"
+    }
+  },
+  {
+    "id": "pubmed:43190790",
+    "date": "2026-12-15",
+    "dateDisplay": "2026/12/15",
+    "title": "Longitudinal FDG-PET reveals metabolic patterns that only partly align with clinical subtypes in multiple system atrophy.",
+    "journal": "European Journal of Nuclear Medicine and Molecular Imaging 2026/12/15 doi:10.1007/s00259-026-08274-7 · Caminiti SP、de Natale ER、Malito R 等（University of Exeter／University of Pavia）",
+    "tag": "自然史／機轉 · 影像生物標記",
+    "note": "→ 18名MSA病人之縱向[18F]FDG-PET研究（13人完成1年追蹤）：以個別化代謝低下「震央」區分出殼核盛行型與小腦盛行型兩種代謝脆弱型態，<b>僅部分與傳統MSA-P/MSA-C臨床分型重疊</b>；小腦代謝脆弱程度與基線疾病嚴重度相關、殼核則否。屬探索性小樣本發現，作者註明須於更大獨立世代驗證。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190790/",
+    "urlLabel": "論文 ↗ PubMed 43190790",
+    "en": {
+      "tag": "Natural history / mechanism · Imaging biomarker",
+      "journal": "European Journal of Nuclear Medicine and Molecular Imaging 2026/12/15, doi:10.1007/s00259-026-08274-7 · Caminiti SP, de Natale ER, Malito R, et al. (University of Exeter / University of Pavia)",
+      "note": "→ A longitudinal [18F]FDG-PET study of 18 MSA patients (13 with 1-year follow-up) identified individual-level putaminal- and cerebellar-prevalent metabolic vulnerability patterns from hypometabolism \"epicenters\" that <b>only partially overlapped with conventional MSA-P/MSA-C clinical classification</b>; cerebellar, but not putaminal, metabolic vulnerability correlated with baseline disease severity. An exploratory finding from a small sample that the authors say warrants validation in larger independent cohorts.",
+      "urlLabel": "Paper ↗ PubMed 43190790"
+    }
+  },
+  {
     "id": "pubmed:43162232",
     "date": "2026-12-10",
     "dateDisplay": "2026/12/10",

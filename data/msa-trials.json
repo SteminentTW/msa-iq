@@ -1,5 +1,23 @@
 [
   {
+    "nct": "NCT06920134",
+    "drug": "ARC-IM Investigational System（硬脊膜外電刺激裝置）",
+    "mechanism": "胸腰椎低位硬脊膜外電刺激（植入式神經刺激系統），用於輔助姿勢性低血壓之血壓調節（症狀治療，非針對MSA病理機轉）",
+    "phase": "探索性安全/初步療效試驗（非藥物分期）",
+    "status": "收案中——<b>本站新收錄</b>。登錄最後更新 2026-12-16（本次掃描當日），實際起始 2025-07-03，單一站點（瑞士洛桑CHUV），主辦者為洛桑聯邦理工學院（EPFL）。⚠️ <b>收案對象以典型與非典型帕金森病合併姿勢性低血壓為主，MSA（含MSA-P與姿勢性低血壓亞群）僅為「包括但不限於」之收案條件之一</b>，全試驗估計僅收5人，無法得知其中實際MSA病人數。主要指標為裝置相關（嚴重）不良事件；公開登錄無任何結果。",
+    "sponsor": "Ecole Polytechnique Fédérale de Lausanne（EPFL）",
+    "cell": false,
+    "primary": "",
+    "url": "https://clinicaltrials.gov/study/NCT06920134",
+    "en": {
+      "drug": "ARC-IM Investigational System (epidural electrical stimulation device)",
+      "mechanism": "Low thoracic epidural electrical stimulation (implanted neurostimulation system) to support blood-pressure regulation in orthostatic hypotension — symptomatic management, not targeted at MSA pathology",
+      "phase": "Exploratory safety/preliminary-efficacy study (not a drug-development phase)",
+      "status": "Recruiting — <b>newly recorded here</b>. Registration last updated 2026-12-16 (the date of this scan); actual start 2025-07-03; single site (CHUV, Lausanne, Switzerland); sponsored by the Ecole Polytechnique Fédérale de Lausanne (EPFL). ⚠️ <b>Enrollment targets typical and atypical Parkinson's disease with orthostatic hypotension; MSA (including the MSA-P/orthostatic-hypotension subgroup) is only one of several conditions listed as \"including but not limited to\"</b>, and the whole study has an estimated enrollment of just 5, with no way to know how many, if any, are MSA patients. The primary outcome is device-related (serious) adverse events; no results have been posted to the registry.",
+      "sponsor": "Ecole Polytechnique Fédérale de Lausanne (EPFL)"
+    }
+  },
+  {
     "nct": "NCT05698017",
     "drug": "hOMSC300（異體口腔黏膜幹細胞）",
     "mechanism": "異體人類口腔黏膜幹細胞鞘內單次注射（細胞治療）",

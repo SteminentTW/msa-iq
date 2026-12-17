@@ -1,5 +1,32 @@
 [
   {
+    "id": "arc-im-epfl",
+    "category": "sympt",
+    "company": "洛桑聯邦理工學院 EPFL／CHUV（瑞士）",
+    "drug": "ARC-IM Investigational System（硬脊膜外電刺激裝置）",
+    "mechanism": "胸腰椎低位硬脊膜外電刺激（植入式神經刺激系統），輔助姿勢性低血壓之血壓調節；症狀治療，不針對α-synuclein病理",
+    "phase": "探索性安全／初步療效試驗（NCT06920134）",
+    "status": "收案中；登錄最後更新 2026-12-16，單一站點（瑞士洛桑），估計收案僅5人",
+    "highlight": false,
+    "relevance": "新進症狀治療型裝置（學術機構主導，瑞士）",
+    "note": "→ 與ampreloxetine同屬姿勢性低血壓症狀治療，但機轉為植入式電刺激裝置而非藥物。⚠️ <b>收案對象以典型與非典型帕金森病合併姿勢性低血壓為主，MSA僅為「包括但不限於」之收案條件之一</b>，全試驗估計僅收5人，無法得知其中實際MSA病人數，亦無任何結果公開讀出。",
+    "en": {
+      "company": "Ecole Polytechnique Fédérale de Lausanne (EPFL) / CHUV (Switzerland)",
+      "drug": "ARC-IM Investigational System (epidural electrical stimulation device)",
+      "mechanism": "Low thoracic epidural electrical stimulation (implanted neurostimulation system) to support blood-pressure regulation in orthostatic hypotension; symptomatic, not targeted at alpha-synuclein pathology",
+      "phase": "Exploratory safety / preliminary-efficacy study (NCT06920134)",
+      "status": "Recruiting; registration last updated 2026-12-16; single site (Lausanne, Switzerland); estimated enrollment of only 5",
+      "relevance": "New symptomatic-treatment device entrant (academic-led, Switzerland)",
+      "note": "In the same orthostatic-hypotension symptomatic-treatment space as ampreloxetine, but via an implanted electrical-stimulation device rather than a drug. ⚠️ <b>Enrollment targets typical and atypical Parkinson's disease with orthostatic hypotension; MSA is only one of several conditions listed as \"including but not limited to\"</b>, the whole study has an estimated enrollment of just 5 with no way to know how many are MSA patients, and no results have been posted."
+    },
+    "sources": [
+      {
+        "label": "ClinicalTrials NCT06920134",
+        "url": "https://clinicaltrials.gov/study/NCT06920134"
+      }
+    ]
+  },
+  {
     "id": "asyn-h21",
     "category": "asyn",
     "company": "上海瑞金醫院（Ruijin Hospital）",

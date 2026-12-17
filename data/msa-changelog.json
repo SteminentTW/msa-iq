@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-17",
+    "dateDisplay": "2026/12/17",
+    "tag": "每日掃描 · 補跑2天 · 新增文獻/試驗/競品",
+    "level": "info",
+    "body": "上次真正發布為2026-12-15，缺口2天（12-16、12-17），在補跑上限3天內，本次合併掃描兩天（PubMed reldate拉長至10天、CT.gov廣掃排序視窗照常涵蓋）。<b>ClinicalTrials.gov</b>廣掃（query.cond=multiple+system+atrophy，filter.overallStatus=RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING，sort=LastUpdatePostDate:desc，pageSize=40）：命中40筆，近7天內有更新者除既有登錄（NCT07617012、NCT07729852、NCT06098612、NCT07640555等狀態與本站紀錄一致）外，發現1筆<b>本站新收錄</b>：NCT06920134（EPFL／CHUV，ARC-IM硬脊膜外電刺激裝置，輔助姿勢性低血壓血壓調節），登錄最後更新2026-12-16；⚠️ 收案對象以典型/非典型帕金森病合併姿勢性低血壓為主，MSA僅為收案條件之一，全試驗估計僅收5人，已加入 trialradar 與在研療法全景（症狀治療類，附完整保留文字）。其餘更新者（NCT07798609/NCT07973342/NCT07429240等）經逐筆核對適應症後確認為FSHD/DMD字面誤命中，非MSA，不收。<b>PubMed</b>「multiple system atrophy」[Title]近10天查得6篇，其中4篇已於先前收錄，<b>新增2篇</b>：pubmed:43197345（北京宣武醫院，姿勢性低血壓與動態腦血流自我調節受損之機轉研究）、pubmed:43190790（Exeter大學／Pavia大學，縱向FDG-PET代謝型態分析，僅部分與傳統MSA-P/MSA-C分型重疊），均屬自然史/機轉研究而非治療性試驗，已加入文獻雷達。<b>公司/產業新聞</b>WebSearch（Alterity ATH434、Lundbeck amlenetug、Teva emrusolmin、Tiziana foralumab、Ono ONO-2808、Ionis ION464）：查得之事實均為本站已收錄內容（含Ono ONO-2808 Ph2於2026/05發表24週期中數據並已登記Ph3 NCT07825402——此二者均已於先前收錄），<b>無近期內新增可查證進展</b>。低頻維護：events.json週檢上次2026-12-10、本次滿7天到期，就MDS 2027/Mission MSA 2027徵稿現況額外查核，<b>未查得新增可核實資訊</b>，本次不更新events.json。所有來源本次均正常回應，無工具或網路異常。",
+    "link": {
+      "tab": "si",
+      "anchor": "trialradar"
+    },
+    "en": {
+      "tag": "Daily scan · 2-day catch-up · new literature/trial/competitor",
+      "body": "Last genuine publish was 2026-12-15, a 2-day gap (12-16, 12-17), within the 3-day backfill cap; this run covers both days in one combined scan (PubMed reldate widened to 10 days, CT.gov's broad-sweep sort window as usual). A <b>ClinicalTrials.gov</b> broad sweep (query.cond=multiple+system+atrophy, filter.overallStatus=RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING, sort=LastUpdatePostDate:desc, pageSize=40) returned 40 hits; among those updated in the last 7 days, besides already-filed registrations (NCT07617012, NCT07729852, NCT06098612, NCT07640555, etc., all with status matching this site's records), one is <b>newly recorded here</b>: NCT06920134 (EPFL/CHUV, the ARC-IM epidural electrical stimulation device to support blood-pressure regulation in orthostatic hypotension), registration last updated 2026-12-16; ⚠️ enrollment targets typical/atypical Parkinson's disease with orthostatic hypotension, with MSA only one of several eligible conditions and an estimated total enrollment of just 5 — added to the Trial Radar and Therapy Landscape (symptomatic-treatment category, with full caveats retained). The other recently updated hits (NCT07798609/NCT07973342/NCT07429240, etc.) were confirmed, after checking each condition, to be literal FSHD/DMD keyword mismatches, not MSA, and were excluded. A <b>PubMed</b> \"multiple system atrophy\"[Title] search over the last 10 days returned 6 hits; 4 were already on file and <b>2 are new</b>: pubmed:43197345 (Xuanwu Hospital, Beijing — a mechanistic study of orthostatic hypotension and impaired dynamic cerebral autoregulation) and pubmed:43190790 (University of Exeter / University of Pavia — a longitudinal FDG-PET metabolic-pattern analysis only partly overlapping with conventional MSA-P/MSA-C classification); both are natural-history/mechanistic studies rather than therapeutic trials, and both were added to the Literature Radar. A <b>company/industry news</b> WebSearch (Alterity ATH434, Lundbeck amlenetug, Teva emrusolmin, Tiziana foralumab, Ono ONO-2808, Ionis ION464) found only facts already on file (including Ono's May 2026 presentation of 24-week Phase 2 interim data for ONO-2808 and its already-registered Phase 3 NCT07825402 — both already filed); <b>no new verifiable progress</b>. Low-frequency maintenance: the events.json weekly review last ran 2026-12-10 and was due again at exactly 7 days; an extra check on the MDS 2027 / Mission MSA 2027 call-for-abstracts status found <b>no new verifiable information</b>, so events.json was not updated this cycle. All sources responded normally with no tool or network anomalies.",
+      "linkLabel": "See Trial Radar"
+    }
+  },
+  {
     "date": "2026-12-15",
     "dateDisplay": "2026/12/15",
     "tag": "每日掃描",
