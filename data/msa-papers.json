@@ -1,5 +1,41 @@
 [
   {
+    "id": "pubmed:43206655",
+    "date": "2026-12-15",
+    "dateDisplay": "2026/12/15",
+    "title": "Benchmarking Progression in Multiple System Atrophy: Meta-Analytic Insights for Trials and Prognosis.",
+    "journal": "Current Neuropharmacology 2026/12/15（線上優先出版）doi:10.2174/011570159X507987261202042306 · Chen D、Dong X、Wan L 等（中南大學湘雅醫院）",
+    "tag": "試驗設計 · UMSARS進展統合分析",
+    "note": "→ 統合19個世代、1264名病人之自然史與對照組UMSARS數據：年化惡化量UMSARS I為5.79分、UMSARS II為5.97分、總分12.08分，世代間異質性大；自然史世代與試驗安慰劑組惡化速度無顯著差異。提供未來試驗樣本數估算基準（如欲偵測50%惡化減緩、80%檢定力，每組約需47–78人）。屬方法學／試驗設計參考，非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206655/",
+    "urlLabel": "論文 ↗ PubMed 43206655",
+    "en": {
+      "tag": "Trial design · UMSARS progression meta-analysis",
+      "journal": "Current Neuropharmacology 2026/12/15 (online ahead of print), doi:10.2174/011570159X507987261202042306 · Chen D, Dong X, Wan L, et al. (Xiangya Hospital, Central South University)",
+      "note": "→ A meta-analysis pooling 19 cohorts (1,264 patients) of natural-history and trial-placebo-arm UMSARS data: annualized worsening was 5.79 points on UMSARS I, 5.97 on UMSARS II, and 12.08 on the total score, with substantial between-study heterogeneity; progression rates did not differ significantly between natural-history and placebo cohorts. Provides sample-size benchmarks for future trials (roughly 47–78 per arm to detect a 50% reduction in progression at 80% power). A methodological / trial-design reference, not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43206655"
+    }
+  },
+  {
+    "id": "pubmed:43184324",
+    "date": "2026-12-14",
+    "dateDisplay": "2026/12/14",
+    "title": "Quantitative (18)F-FD4 α-synuclein PET Imaging in Parkinson's Disease and Multiple System Atrophy.",
+    "journal": "Alzheimer's & Dementia 2026/12/14 doi:10.1002/alz71966_010082 · Gunn R、Rizzo G、Searle G 等（XingImaging／Imperial College London／上海交通大學／復旦大學附屬華山醫院）",
+    "tag": "生物標記 · α-synuclein PET顯影劑",
+    "note": "→ 18名受試者（健康對照4人、PD 6人、MSA 8人，含MSA-P／MSA-C／混合亞型）以新型α-synuclein纖維PET顯影劑18F-FD4進行試驗性造影：PD於黑質、蒼白球、殼核訊號升高；MSA則在殼核、蒼白球、橋腦、小腦中腳呈現較廣泛升高，並具亞型特異性模式（MSA-C／混合亞型於橋腦與小腦中腳訊號升高）。初步概念驗證規模試驗，樣本數極小，尚非驗證性診斷工具。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184324/",
+    "urlLabel": "論文 ↗ PubMed 43184324",
+    "en": {
+      "tag": "Biomarker · α-synuclein PET tracer",
+      "journal": "Alzheimer's & Dementia 2026/12/14 doi:10.1002/alz71966_010082 · Gunn R, Rizzo G, Searle G, et al. (XingImaging / Imperial College London / Shanghai Jiao Tong University / Huashan Hospital, Fudan University)",
+      "note": "→ In 18 participants (4 healthy controls, 6 PD, 8 MSA including MSA-P/MSA-C/mixed subtypes), a novel α-synuclein fibril PET tracer, 18F-FD4, showed elevated signal in the substantia nigra, globus pallidus and putamen in PD, and broader, subtype-specific increases in the putamen, globus pallidus, pons and middle cerebellar peduncles in MSA (pons/peduncle signal specifically in MSA-C/mixed subtypes). A small proof-of-concept imaging study, not yet a validated diagnostic tool.",
+      "urlLabel": "Paper ↗ PubMed 43184324"
+    }
+  },
+  {
     "id": "pubmed:43197345",
     "date": "2026-12-16",
     "dateDisplay": "2026/12/16",

@@ -1,5 +1,23 @@
 [
   {
+    "nct": "NCT05696717",
+    "drug": "Ampreloxetine（TD-9855）",
+    "mechanism": "選擇性正腎上腺素回收抑制劑，治療MSA合併神經性姿勢性低血壓（nOH）；症狀治療，非疾病修飾",
+    "phase": "Ph3（多期：篩選／開放標籤／隨機停藥期／長期延伸期LTE）",
+    "status": "已終止——<b>本站新收錄登記編號</b>（既有readout已以論文形式收錄於results.json「ampreloxetine-withdrawal」，本筆為對應之ClinicalTrials.gov登記本身）。登錄最後更新 2026-12-11：已完成全部收案，惟長期延伸期（LTE）因先前完成之隨機停藥期主要結果已出爐而提前終止，非安全性問題。試驗起始2023-06-27，完成日2026-08-06。",
+    "sponsor": "Theravance Biopharma",
+    "cell": false,
+    "primary": "",
+    "url": "https://clinicaltrials.gov/study/NCT05696717",
+    "en": {
+      "drug": "Ampreloxetine (TD-9855)",
+      "mechanism": "Selective norepinephrine reuptake inhibitor for neurogenic orthostatic hypotension (nOH) in MSA; symptomatic, not disease-modifying",
+      "phase": "Phase 3 (multi-period: screening / open-label / randomized withdrawal / long-term extension)",
+      "status": "Terminated — <b>registration newly recorded here</b> (the readout itself was already captured as a published-paper result in results.json under \"ampreloxetine-withdrawal\"; this entry is the corresponding ClinicalTrials.gov registration). Registration last updated 2026-12-11: enrollment was fully completed, but the long-term extension (LTE) period was terminated early once the primary results of the already-completed randomized withdrawal period were in — not a safety stop. Study started 2023-06-27, completed 2026-08-06.",
+      "sponsor": "Theravance Biopharma"
+    }
+  },
+  {
     "nct": "NCT06920134",
     "drug": "ARC-IM Investigational System（硬脊膜外電刺激裝置）",
     "mechanism": "胸腰椎低位硬脊膜外電刺激（植入式神經刺激系統），用於輔助姿勢性低血壓之血壓調節（症狀治療，非針對MSA病理機轉）",
