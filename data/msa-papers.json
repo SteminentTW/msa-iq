@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43206449",
+    "date": "2026-12-15",
+    "dateDisplay": "2026/12/15",
+    "title": "Skin α-synuclein seed amplification assay for the identification of multiple system atrophy.",
+    "journal": "NPJ Parkinson's Disease 2026（Sep 8 刊期）· Ma Y 等",
+    "tag": "診斷 · 皮膚 α-突觸核蛋白 SAA",
+    "note": "→ 以皮膚檢體 α-突觸核蛋白種子擴增試驗（SAA）辨識 MSA 的診斷研究；屬診斷方法，非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206449/",
+    "urlLabel": "論文 ↗ PubMed 43206449",
+    "en": {
+      "tag": "Diagnostics · skin α-synuclein SAA",
+      "journal": "NPJ Parkinson's Disease 2026 (Sep 8 issue) · Ma Y et al.",
+      "note": "→ A diagnostic study using a skin α-synuclein seed amplification assay to identify MSA; a diagnostic method, not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43206449"
+    }
+  },
+  {
     "id": "pubmed:43206655",
     "date": "2026-12-15",
     "dateDisplay": "2026/12/15",

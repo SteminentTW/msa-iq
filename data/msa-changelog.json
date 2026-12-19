@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-19",
+    "dateDisplay": "2026/12/19",
+    "tag": "每日掃描 · 新增文獻",
+    "level": "info",
+    "body": "上次發布為2026-12-18，缺口0天。CT.gov查詢近期更新者經逐筆核對，無新的MSA試驗（命中者多為FSHD、DMD、SMA等非MSA適應症）。新增1則文獻：<b>皮膚α-突觸核蛋白種子擴增試驗辨識MSA</b>（NPJ Parkinsons Dis）。",
+    "en": {
+      "tag": "Daily scan · new paper",
+      "body": "Last published 2026-12-18, gap 0 days. Recently updated CT.gov records were checked one by one; no new MSA trials (hits were mostly non-MSA indications such as FSHD, DMD and SMA). Added 1 paper: <b>skin α-synuclein seed amplification assay for identifying MSA</b> (NPJ Parkinsons Dis)."
+    }
+  },
+  {
     "date": "2026-12-18",
     "dateDisplay": "2026/12/18",
     "tag": "每日掃描 · 新增文獻/試驗",
