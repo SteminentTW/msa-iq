@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43213985",
+    "date": "2026-12-20",
+    "dateDisplay": "2026/12/20",
+    "title": "Case report: Adult-onset krabbe disease with a hot cross bun sign mimicking cerebellar-type multiple system atrophy and immune-mediated cerebellitis.",
+    "journal": "Frontiers in Genetics 2026 · Shen D 等",
+    "tag": "鑑別診斷 · 病例報告",
+    "note": "→ 成人型Krabbe病出現「十字麵包徵」而類似小腦型MSA之病例報告；屬鑑別診斷參考，非療效資料。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213985/",
+    "urlLabel": "論文 ↗ PubMed 43213985",
+    "en": {
+      "tag": "Differential diagnosis · case report",
+      "journal": "Frontiers in Genetics 2026 · Shen D et al.",
+      "note": "→ A case report of adult-onset Krabbe disease with a hot cross bun sign mimicking cerebellar-type MSA; a differential-diagnosis reference, not efficacy data.",
+      "urlLabel": "Paper ↗ PubMed 43213985"
+    }
+  },
+  {
     "id": "pubmed:43206449",
     "date": "2026-12-15",
     "dateDisplay": "2026/12/15",
