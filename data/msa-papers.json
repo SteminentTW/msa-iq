@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43218608",
+    "date": "2026-12-21",
+    "dateDisplay": "2026/12/21",
+    "title": "Brain lipid dysregulation distinguishes Parkinson's disease and multiple system atrophy.",
+    "journal": "NPJ Parkinson's Disease 2026（Aug 11 刊期）· Pickford R 等",
+    "tag": "病理 · 腦脂質組學",
+    "note": "→ 腦組織脂質失調可區分帕金森氏症與 MSA 的研究；屬機制／生物標記研究，非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218608/",
+    "urlLabel": "論文 ↗ PubMed 43218608",
+    "en": {
+      "tag": "Pathology · brain lipidomics",
+      "journal": "NPJ Parkinson's Disease 2026 (Aug 11 issue) · Pickford R et al.",
+      "note": "→ A study reporting that brain lipid dysregulation distinguishes Parkinson's disease from MSA; a mechanism/biomarker study, not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43218608"
+    }
+  },
+  {
     "id": "pubmed:43206449",
     "date": "2026-12-15",
     "dateDisplay": "2026/12/15",
