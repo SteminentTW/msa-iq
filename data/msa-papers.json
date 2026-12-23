@@ -1,5 +1,41 @@
 [
   {
+    "id": "pubmed:43229166",
+    "date": "2026-12-24",
+    "dateDisplay": "2026/12/24",
+    "title": "Towards precision differential diagnosis in parkinsonian disorders: discriminating Parkinson's disease and multiple system atrophy",
+    "journal": "BMC Medical Informatics and Decision Making 2026（Oct 5 刊期）· Pisani N 等",
+    "tag": "診斷 · 帕金森症候群鑑別（機器學習）",
+    "note": "→ 以資料模型區分帕金森氏症與MSA的鑑別診斷研究；屬診斷方法，非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229166/",
+    "urlLabel": "論文 ↗ PubMed 43229166",
+    "en": {
+      "tag": "Diagnostics · parkinsonian differential diagnosis (machine learning)",
+      "journal": "BMC Med Inform Decis Mak 2026 (Oct 5 issue) · Pisani N et al.",
+      "note": "→ A data-model study discriminating Parkinson's disease from MSA; a diagnostic method, not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43229166"
+    }
+  },
+  {
+    "id": "pubmed:43218608",
+    "date": "2026-12-24",
+    "dateDisplay": "2026/12/24",
+    "title": "Brain lipid dysregulation distinguishes Parkinson's disease and multiple system atrophy.",
+    "journal": "NPJ Parkinson's Disease 2026（Aug 11 刊期）· Pickford R 等",
+    "tag": "診斷 · 腦脂質／生物標記",
+    "note": "→ 腦脂質失調可區分帕金森氏症與MSA之生物標記研究；非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218608/",
+    "urlLabel": "論文 ↗ PubMed 43218608",
+    "en": {
+      "tag": "Diagnostics · brain lipids / biomarkers",
+      "journal": "NPJ Parkinson's Disease 2026 (Aug 11 issue) · Pickford R et al.",
+      "note": "→ A biomarker study showing brain lipid dysregulation distinguishes Parkinson's disease from MSA; not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43218608"
+    }
+  },
+  {
     "id": "pubmed:43206449",
     "date": "2026-12-15",
     "dateDisplay": "2026/12/15",
