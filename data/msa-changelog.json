@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-26",
+    "dateDisplay": "2026/12/26",
+    "tag": "每日掃描 · 試驗更新",
+    "level": "info",
+    "body": "上次真正發布為2026-12-19，缺口7天，超過補跑上限3天，依規則僅掃最近3天，其餘日期記為「缺口未回補」。CT.gov：<b>NCT06568237（emrusolmin／TOPAS-MSA）</b>登錄於12/21更新，主要完成日與完成日改為2026-12-15，狀態仍為Active, not recruiting，已同步至試驗雷達。其餘命中為非MSA適應症，未收錄。PubMed近7天命中者多為前期刊期或鑑別診斷／案例報告，與在研療法追蹤無直接關聯，未新增文獻。",
+    "en": {
+      "tag": "Daily scan · trial update",
+      "body": "Last published 2026-12-19, a gap of 7 days, which exceeds the 3-day catch-up limit; only the most recent 3 days were scanned and the remaining days are recorded as a gap not back-filled. CT.gov: the registration of <b>NCT06568237 (emrusolmin / TOPAS-MSA)</b> was updated on 12/21, with primary and study completion dates changed to 2026-12-15 and status still Active, not recruiting; synchronised to the Trial Radar. Other hits were non-MSA indications and were not added. PubMed hits in the last 7 days were mostly earlier-issue papers, differential-diagnosis studies or case reports without direct relevance to tracked therapies; no papers were added."
+    }
+  },
+  {
     "date": "2026-12-19",
     "dateDisplay": "2026/12/19",
     "tag": "每日掃描 · 新增文獻",
@@ -16,7 +27,11 @@
     "tag": "每日掃描 · 新增文獻/試驗",
     "level": "info",
     "body": "上次真正發布為2026-12-17，缺口0天，屬正常每日掃描，無需補跑。<b>ClinicalTrials.gov</b>廣掃（query.cond=multiple+system+atrophy，filter.overallStatus=RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING，sort=LastUpdatePostDate:desc，pageSize=50）：命中50筆，近7天內有更新者除既有登錄（NCT06920134、NCT07617012、NCT06098612、NCT07729852狀態與本站紀錄一致，僅時間戳推進）外，發現1筆<b>本站新收錄登記</b>：<b>NCT05696717（Theravance Biopharma，Ampreloxetine Ph3隨機停藥／長期延伸試驗）</b>——登錄最後更新2026-12-11，已終止，已完成全部收案；本次終止為長期延伸期（LTE）因先前已完成之隨機停藥期主要結果出爐後提前終止，非安全性問題，其讀出早已以論文形式收錄於本站results.json「ampreloxetine-withdrawal」，本筆為補登對應之ClinicalTrials.gov登記本身。其餘近期更新命中（NCT07444476/NCT07221669/NCT07444450/NCT04729907等Biogen Salanersen／SMA、NCT07973342/NCT07798609 FSHD、NCT07429240 DMD等）均為「atrophy」字面誤觸之無關疾病試驗，依準則不收。<b>PubMed</b>（「multiple system atrophy」[Title]，reldate=9）：命中6筆，4筆既有收錄，新增2則——① <b>UMSARS年化惡化統合分析</b>（中南大學湘雅醫院，19世代1264名病人，提供未來試驗樣本數估算基準）；② <b>18F-FD4 α-synuclein PET顯影劑</b>概念驗證造影研究（XingImaging／復旦大學華山醫院，n=18，MSA呈現橋腦／小腦中腳訊號升高之亞型特異性模式）。<b>公司新聞掃描</b>（Alterity ATH434、Lundbeck amlenetug、Ono ONO-2808、Teva emrusolmin、Tiziana foralumab、Ionis ION464）：WebSearch均未查得本週新進展，Lundbeck amlenetug Ph3 MASCOT試驗仍在收案，尚無樞紐讀出。msa-events.json週檢（上次實質更新2026-12-10，已逾7天週期，惟現有4筆會議紀錄查核後均無新進展——MDS 2027、International MSA Congress 2027徵稿與早鳥時程皆未變，本次暫不另記異動；<b>列為下次執行時應補做之待辦</b>）。",
-    "link": {"label": "詳見 文獻雷達 ↗", "tab": "si", "anchor": "litradar"},
+    "link": {
+      "label": "詳見 文獻雷達 ↗",
+      "tab": "si",
+      "anchor": "litradar"
+    },
     "en": {
       "tag": "Daily scan · new paper/trial",
       "body": "Gap since the last real publish (2026-12-17) was 0 days, a normal daily scan with no backfill needed. <b>ClinicalTrials.gov</b> broad scan (query.cond=multiple+system+atrophy, filter.overallStatus=RECRUITING/ACTIVE_NOT_RECRUITING/NOT_YET_RECRUITING, sort=LastUpdatePostDate:desc, pageSize=50): 50 hits; among those updated within the last 7 days, besides existing registrations (NCT06920134, NCT07617012, NCT06098612, NCT07729852 — status matches our records, only timestamps advanced), one was <b>newly recorded here</b>: <b>NCT05696717 (Theravance Biopharma, the Ampreloxetine Phase 3 randomized-withdrawal/long-term-extension trial)</b> — registration last updated 2026-12-11, now terminated, with enrollment fully completed; the termination applied only to the long-term extension (LTE) period, triggered once the already-completed randomized-withdrawal period's primary results were in, not a safety stop — that readout was already captured as a published-paper result in results.json under \"ampreloxetine-withdrawal\", and this entry simply backfills the corresponding ClinicalTrials.gov registration itself. Other recently updated hits (NCT07444476/NCT07221669/NCT07444450/NCT04729907 — Biogen Salanersen/SMA; NCT07973342/NCT07798609 — FSHD; NCT07429240 — DMD; etc.) were unrelated conditions caught by the literal \"atrophy\" keyword and excluded per the inclusion criteria. <b>PubMed</b> (\"multiple system atrophy\"[Title], reldate=9): 6 hits, 4 already on file, 2 new additions — (1) a <b>UMSARS annualized-progression meta-analysis</b> (Xiangya Hospital, Central South University; 19 cohorts, 1,264 patients; provides sample-size benchmarks for future trials); (2) a <b>18F-FD4 α-synuclein PET tracer</b> proof-of-concept imaging study (XingImaging / Huashan Hospital, Fudan University; n=18; MSA showed a subtype-specific pattern of elevated pons/middle-cerebellar-peduncle signal). <b>Company news scan</b> (Alterity ATH434, Lundbeck amlenetug, Ono ONO-2808, Teva emrusolmin, Tiziana foralumab, Ionis ION464): WebSearch found no new developments this week; Lundbeck's amlenetug Phase 3 MASCOT trial remains in enrollment with no pivotal readout yet. The msa-events.json weekly check (last substantive update 2026-12-10, now past its 7-day cycle) found, on review of the 4 existing entries, no material change — MDS 2027 and the International MSA Congress 2027's call-for-abstracts/early-bird timeline are unchanged, so no new entry was logged this round; <b>flagged as a pending item to complete next run</b>."
