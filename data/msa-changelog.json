@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-27",
+    "dateDisplay": "2026/12/27",
+    "tag": "每日掃描 · 無新增",
+    "level": "info",
+    "body": "上次發布為2026-12-26，本次掃描2026-12-24起。CT.gov（multiple system atrophy）無2026-12-24以後之更新紀錄，無新試驗。PubMed命中2篇（周邊發炎與直立性低血壓；帕金森症候群鑑別診斷）屬診斷／機轉類，與在研療法追蹤無直接關聯，未收錄。公司／產業新聞之網路搜尋本次未執行，未新增新聞。",
+    "en": {
+      "tag": "Daily scan · no additions",
+      "body": "Last published 2026-12-26; this scan covers 2026-12-24 onward. CT.gov (multiple system atrophy) showed no updates since 2026-12-24 and no new trials. Two PubMed hits (peripheral inflammation and orthostatic hypotension; differential diagnosis of parkinsonian disorders) concern diagnosis or mechanism and have no direct relevance to tracked therapies; not added. The company/industry news web search was not run this time; no news added."
+    }
+  },
+  {
     "date": "2026-12-26",
     "dateDisplay": "2026/12/26",
     "tag": "每日掃描 · 試驗更新",
