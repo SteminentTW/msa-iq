@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-29",
+    "dateDisplay": "2026/12/29",
+    "tag": "每日掃描 · 無新增",
+    "level": "info",
+    "body": "上次真正發布為2026-12-25（依commit日期判定），缺口4天，超過補跑上限3天，依規則僅掃最近3天。CT.gov（LastUpdatePostDate 2026-12-25起）命中NCT07825402（ONO-2808 Ph3，已收錄，無實質變更）及兩項非療法型觀察試驗，無新增。PubMed近7天命中者為鑑別診斷、生物標記與周邊發炎綜述，未收錄。本日無新增內容，僅更新掃描日期。另：依環境規定本次推送至開發分支，未直接推送main。",
+    "en": {
+      "tag": "Daily scan · no new items",
+      "body": "Last published 2026-12-25 (by commit date), a gap of 4 days, exceeding the 3-day catch-up limit; only the most recent 3 days were scanned. CT.gov (LastUpdatePostDate from 2026-12-25) returned NCT07825402 (ONO-2808 Ph3, already tracked, no substantive change) and two non-therapeutic observational studies; nothing added. PubMed hits (last 7 days) were differential-diagnosis, biomarker and peripheral-inflammation review papers and were not added. No new content today; only the scan date was updated. Note: per environment rules this run was pushed to the development branch, not directly to main."
+    }
+  },
+  {
     "date": "2026-12-26",
     "dateDisplay": "2026/12/26",
     "tag": "每日掃描 · 試驗更新",
