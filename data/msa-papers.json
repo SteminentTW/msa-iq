@@ -1,5 +1,23 @@
 [
   {
+    "id": "pubmed:43239163",
+    "date": "2026-12-29",
+    "dateDisplay": "2026/12/29",
+    "title": "The Potential Role of Peripheral Inflammation in Orthostatic Hypotension Associated with Multiple System Atrophy.",
+    "journal": "Neurology International 2026（Dec 3 刊期）· Kutyłowski K 等",
+    "tag": "病理機轉 · 週邊發炎與姿勢性低血壓",
+    "note": "→ 探討週邊發炎與 MSA 相關姿勢性低血壓之可能關聯的文獻；屬機轉探討，非療效讀出。",
+    "highlight": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239163/",
+    "urlLabel": "論文 ↗ PubMed 43239163",
+    "en": {
+      "tag": "Pathophysiology · peripheral inflammation and orthostatic hypotension",
+      "journal": "Neurology International 2026 (Dec 3 issue) · Kutyłowski K et al.",
+      "note": "→ A paper on the possible role of peripheral inflammation in MSA-associated orthostatic hypotension; a mechanistic discussion, not an efficacy readout.",
+      "urlLabel": "Paper ↗ PubMed 43239163"
+    }
+  },
+  {
     "id": "pubmed:43206449",
     "date": "2026-12-15",
     "dateDisplay": "2026/12/15",

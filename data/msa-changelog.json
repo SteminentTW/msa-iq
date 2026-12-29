@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-30",
+    "dateDisplay": "2026/12/30",
+    "tag": "每日掃描 · 試驗更新與新增文獻",
+    "level": "info",
+    "body": "上次真正發布為2026-12-26，缺口3天（12/27–12/29），已併同補掃。CT.gov：<b>NCT07825402（ONO-2808 Ph3，MSA-P）</b>登錄於12/28更新，新增預估收案人數486人，狀態仍為尚未招募，已同步至試驗雷達；其餘命中（DMD、帕金森氏症前驅、自主神經衰竭實驗室評估）非 MSA 治療試驗，未收錄。新增1則文獻（週邊發炎與 MSA 姿勢性低血壓，機轉探討）。本次因環境規則，變更推送至指定開發分支，未直接推送 main。",
+    "en": {
+      "tag": "Daily scan · trial update and new paper",
+      "body": "Last published 2026-12-26, a gap of 3 days (12/27–12/29), covered in this scan. CT.gov: the registration of <b>NCT07825402 (ONO-2808 Ph3, MSA-P)</b> was updated on 12/28 with an estimated enrollment of 486 participants, status still Not yet recruiting; synchronised to the Trial Radar. Other hits (DMD, prodromal Parkinson's disease, autonomic failure laboratory evaluation) are not MSA therapeutic trials and were not added. Added 1 paper (peripheral inflammation and MSA orthostatic hypotension; mechanistic discussion). Per environment rules, changes were pushed to the designated development branch rather than main."
+    }
+  },
+  {
     "date": "2026-12-26",
     "dateDisplay": "2026/12/26",
     "tag": "每日掃描 · 試驗更新",
