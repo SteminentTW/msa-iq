@@ -2,12 +2,23 @@
   {
     "date": "2026-12-30",
     "dateDisplay": "2026/12/30",
+    "tag": "補登 · 未上線內容與廣掃",
+    "level": "info",
+    "body": "部分每日掃描結果先前僅存於開發分支、未發布至本站，經逐筆去重並核對原始來源後補登：<b>ATH434 於 AAN 2026 之 MuSyCA 量表分析</b>（同一 Ph2 試驗之再分析）與文獻 2 則（腦脂質體學、影像組學鑑別診斷）。同時補做廣掃：新增 emrusolmin 健康受試者試驗（NCT07674940）。另更正當日收錄文獻 PubMed 43239163 之摘要說明，原說明未反映作者結論。新聞搜尋未查得 12 月之新公告。",
+    "en": {
+      "tag": "Backfill · unpublished items and broad scan",
+      "body": "Some daily scan results had been held on development branches and not published here; they were de-duplicated, checked against original sources and added: the <b>ATH434 MuSyCA analysis presented at AAN 2026</b> (a re-analysis of the same Ph2 trial) and 2 papers (brain lipidomics; radiomics-based differential diagnosis). The broad scan was also completed, adding an emrusolmin healthy-participant trial (NCT07674940). The note for PubMed 43239163, added earlier today, was corrected because it did not reflect the authors' conclusion. News searches found no new December announcements."
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "dateDisplay": "2026/12/30",
     "tag": "每日掃描 · 試驗更新與新增文獻",
     "level": "info",
-    "body": "上次真正發布為2026-12-26，缺口3天（12/27–12/29），已併同補掃。CT.gov：<b>NCT07825402（ONO-2808 Ph3，MSA-P）</b>登錄於12/28更新，新增預估收案人數486人，狀態仍為尚未招募，已同步至試驗雷達；其餘命中（DMD、帕金森氏症前驅、自主神經衰竭實驗室評估）非 MSA 治療試驗，未收錄。新增1則文獻（週邊發炎與 MSA 姿勢性低血壓，機轉探討）。本次未執行公司／產業新聞搜尋與主動發現新競品之廣掃。",
+    "body": "上次真正發布為2026-12-26，缺口3天（12/27–12/29），已併同補掃。CT.gov：<b>NCT07825402（ONO-2808 Ph3，MSA-P）</b>登錄於12/28更新，新增預估收案人數486人，狀態仍為尚未招募，已同步至試驗雷達；其餘命中（DMD、帕金森氏症前驅、自主神經衰竭實驗室評估）非 MSA 治療試驗，未收錄。新增1則文獻（週邊發炎與 MSA 姿勢性低血壓，機轉探討）。公司／產業新聞搜尋與廣掃於當日稍後補做，見上一筆。",
     "en": {
       "tag": "Daily scan · trial update and new paper",
-      "body": "Last published 2026-12-26, a gap of 3 days (12/27–12/29), covered in this scan. CT.gov: the registration of <b>NCT07825402 (ONO-2808 Ph3, MSA-P)</b> was updated on 12/28 with an estimated enrollment of 486 participants, status still Not yet recruiting; synchronised to the Trial Radar. Other hits (DMD, prodromal Parkinson's disease, autonomic failure laboratory evaluation) are not MSA therapeutic trials and were not added. Added 1 paper (peripheral inflammation and MSA orthostatic hypotension; mechanistic discussion). Company and industry news searches and the broad scan for new entrants were not performed in this run."
+      "body": "Last published 2026-12-26, a gap of 3 days (12/27–12/29), covered in this scan. CT.gov: the registration of <b>NCT07825402 (ONO-2808 Ph3, MSA-P)</b> was updated on 12/28 with an estimated enrollment of 486 participants, status still Not yet recruiting; synchronised to the Trial Radar. Other hits (DMD, prodromal Parkinson's disease, autonomic failure laboratory evaluation) are not MSA therapeutic trials and were not added. Added 1 paper (peripheral inflammation and MSA orthostatic hypotension; mechanistic discussion). Company and industry news searches and the broad scan were completed later the same day; see the entry above."
     }
   },
   {

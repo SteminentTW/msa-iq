@@ -1,5 +1,23 @@
 [
   {
+    "nct": "NCT07674940",
+    "drug": "Emrusolmin（TEV-56286）健康受試者試驗",
+    "mechanism": "α-synuclein 寡聚體標的（口服小分子）",
+    "phase": "Ph1（健康受試者）",
+    "status": "<b>收案中</b>（登錄自 2026-09-08 起未再更新）。雙盲、不同劑量之健康受試者試驗，2026-06-26 實際起始，預估收案 69 人、完成 2027-01-22。⚠️ Teva 已於 2026/11/02 宣布終止 TOPAS-MSA Ph2；本試驗登錄之最後更新早於該公告，現況無法由登錄確認。",
+    "sponsor": "Teva",
+    "cell": false,
+    "primary": "2027-01",
+    "url": "https://clinicaltrials.gov/study/NCT07674940",
+    "en": {
+      "drug": "Emrusolmin (TEV-56286) healthy-participant trial",
+      "mechanism": "Targets α-synuclein oligomers (oral small molecule)",
+      "phase": "Ph1 (healthy participants)",
+      "status": "<b>Recruiting</b> (registration not updated since 2026-09-08). Double-blind trial of different doses in healthy participants; actual start 2026-06-26, estimated enrolment 69 and completion 2027-01-22. ⚠️ Teva announced termination of the TOPAS-MSA Ph2 on 2026/11/02; this registration was last updated before that announcement, so its current status cannot be confirmed from the registry.",
+      "sponsor": "Teva"
+    }
+  },
+  {
     "nct": "NCT05696717",
     "drug": "Ampreloxetine（TD-9855）",
     "mechanism": "選擇性正腎上腺素回收抑制劑，治療MSA合併神經性姿勢性低血壓（nOH）；症狀治療，非疾病修飾",
