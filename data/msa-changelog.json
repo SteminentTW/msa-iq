@@ -1,5 +1,21 @@
 [
   {
+    "date": "2027-01-02",
+    "dateDisplay": "2027/01/02",
+    "tag": "每日掃描",
+    "level": "info",
+    "body": "補掃 2027/01/01 漏跑日（main 上次發布日 2026/12/31）：新增 1 則科學文獻（PubMed 43262835，穿戴式感測器鑑別 PD 與 MSA）；CT.gov 無新增試驗（NCT07825402 等既有項目已收錄，其餘為非MSA適應症）。",
+    "link": {
+      "label": "詳見 文獻雷達 ↗",
+      "tab": "si",
+      "anchor": "litradar"
+    },
+    "en": {
+      "tag": "Daily scan",
+      "body": "Catch-up scan for the missed 2027-01-01 run (last publication on main: 2026-12-31): 1 new paper added (PubMed 43262835, wearable-sensor PD vs MSA differentiation); no new trials on ClinicalTrials.gov (NCT07825402 and others already recorded; remaining hits were non-MSA indications)."
+    }
+  },
+  {
     "date": "2027-01-01",
     "dateDisplay": "2027/01/01",
     "tag": "每日掃描",
